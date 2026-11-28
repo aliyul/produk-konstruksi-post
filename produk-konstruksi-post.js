@@ -53,6 +53,7 @@ const urlMappingProdukBetonPrecastPost = {
 // 📁 PRODUK PANEL BETON PRECAST
 // Parent: Panel Beton Precast (/p/panel-beton-precast.html)
 // ============================================================
+/*
 const urlMappingProdukPanelBetonPrecastPost = {
     // [MONEY_MASTER]
     "https://www.betonjayareadymix.com/2022/02/harga-panel-beton-precast.html": "Harga Panel Beton Precast",
@@ -76,11 +77,13 @@ const urlMappingProdukPanelBetonPrecastPost = {
     "https://www.betonjayareadymix.com/2022/02/panel-dinding-beton-pracetak-ringan.html": "Panel Dinding Beton Pracetak Ringan",
     "https://www.betonjayareadymix.com/2022/02/panel-beton-pracetak-untuk-gedung.html": "Panel Beton Pracetak Untuk Gedung"
 };
+*/
 
 // ============================================================
 // 📁 PRODUK BETON RINGAN PRECAST
 // Parent: Beton Ringan Precast (/p/beton-ringan-precast.html)
 // ============================================================
+/*
 const urlMappingProdukBetonRinganPrecastPost = {
     // [MONEY_MASTER]
     "https://www.betonjayareadymix.com/2021/07/harga-beton-ringan-precast.html": "Harga Beton Ringan Precast",
@@ -100,6 +103,7 @@ const urlMappingProdukBetonRinganPrecastPost = {
     "https://www.betonjayareadymix.com/2021/07/pabrik-beton-ringan-precast.html": "Pabrik Beton Ringan Precast",
     "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-siap-pakai.html": "Beton Ringan Precast Siap Pakai"
 };
+*/
 
 // ============================================================
 // 📁 PRODUK TIANG PANCANG BETON
@@ -411,8 +415,6 @@ const urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost = {
 
     var ALL_MAPPINGS = [
         urlMappingProdukBetonPrecastPost,
-        urlMappingProdukPanelBetonPrecastPost,
-        urlMappingProdukBetonRinganPrecastPost,
         urlMappingProdukTiangPancangBeton,
         urlMappingProdukJualAlatBeratTambang,
         urlMappingProdukJualAlatBerat,
@@ -484,38 +486,10 @@ function initProdukKonsPost() {
             urlMappingProdukBetonPrecastPost,
             cleanUrlProdukKons,
             [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+               { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Beton Precast', url: 'https://www.betonjayareadymix.com/p/daftar-beton-precast.html' },
+                { name: 'Perbandingan Beton Precast', url: 'https://www.betonjayareadymix.com/p/perbandingan-beton-precast.html' },
                 { name: 'Beton Precast', url: 'https://www.betonjayareadymix.com/p/beton-precast.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-
-    // ───────────────────────────────────────────────────────
-    // [BLOK 2] PRODUK PANEL BETON PRECAST
-    // ───────────────────────────────────────────────────────
-    if (urlMappingProdukPanelBetonPrecastPost[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukPanelBetonPrecastPost,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Panel Beton Precast', url: 'https://www.betonjayareadymix.com/p/panel-beton-precast.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-
-    // ───────────────────────────────────────────────────────
-    // [BLOK 3] PRODUK BETON RINGAN PRECAST
-    // ───────────────────────────────────────────────────────
-    if (urlMappingProdukBetonRinganPrecastPost[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukBetonRinganPrecastPost,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Beton Ringan Precast', url: 'https://www.betonjayareadymix.com/p/beton-ringan-precast.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
