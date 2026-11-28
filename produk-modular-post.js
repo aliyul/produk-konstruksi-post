@@ -34,6 +34,38 @@ const urlMappingModularKamarMandiToiletFromMoneyPageToVariant = {
   // Pricing Hub Spesifik
   "https://www.betonjayareadymix.com/2019/04/harga-toilet-modular.html": "Harga Toilet Modular"
 };
+
+//BETON RINGAN
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-ringan (Money-Master)
+// ➔ CHILD: Variant (Harga, Aplikasi, & Kondisi)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonRinganFromMoneyMasterToVariant = {
+   "https://www.betonjayareadymix.com/2021/07/spesifikasi-beton-ringan-precast.html": "Spesifikasi Beton Ringan Precast",
+  "https://www.betonjayareadymix.com/2021/07/kelebihan-beton-ringan-precast.html": "Kelebihan Beton Ringan Precast",
+  // Pricing
+  "https://www.betonjayareadymix.com/2021/07/harga-beton-ringan-precast.html": "Harga Beton Ringan Precast",
+  
+  // Target Aplikasi & Kondisi (Dikoreksi dari Sub-Variant)
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-untuk-bangunan.html": "Beton Ringan Precast Untuk Bangunan",
+  "https://www.betonjayareadymix.com/2021/07/pabrik-beton-ringan-precast.html": "Pabrik Beton Ringan Precast",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-siap-pakai.html": "Beton Ringan Precast Siap Pakai",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-berkualitas.html": "Beton Ringan Precast Berkualitas"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-ringan (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal per Kota)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonRinganFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-jakarta.html": "Beton Ringan Precast Jakarta",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-bogor.html": "Beton Ringan Precast Bogor",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-depok.html": "Beton Ringan Precast Depok",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-tangerang.html": "Beton Ringan Precast Tangerang",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-bekasi.html": "Beton Ringan Precast Bekasi",
+  "https://www.betonjayareadymix.com/2021/07/beton-ringan-precast-karawang.html": "Beton Ringan Precast Karawang",
+  "https://www.betonjayareadymix.com/2021/07/jual-beton-ringan-precast-jakarta.html": "Jual Beton Ringan Precast Jakarta"
+};
 // Panel Beton
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: panel-beton (Money-Master)
@@ -242,6 +274,10 @@ const urlMappingRosterBetonFromMoneyMasterToMoneyChild = {
         urlMappingBangunanPrefabModularFromMoneyMasterToMoneyPage,
         urlMappingModularKamarMandiToiletFromMoneyPageToVariant,
         urlMappingBangunanPrefabModularFromMoneyMasterToVariant,
+
+        urlMappingBetonRinganFromMoneyMasterToVariant,
+        urlMappingBetonRinganFromMoneyMasterToMoneyChild,
+        
         urlMappingPanelBetonFromMoneyMasterToMoneyPage,
         urlMappingPanelBetonFromMoneyMasterToVariant,
         urlMappingPanelBetonFromMoneyMasterToMoneyChild,
@@ -354,6 +390,33 @@ function initProdukModularPost() {
         );
     }
 
+    //BETON RINGAN
+     if (urlMappingBetonRinganFromMoneyMasterToVariant[cleanUrlProdukModularKons]) {
+        generateBreadcrumbShared(
+            urlMappingBetonRinganFromMoneyMasterToVariant,
+            cleanUrlProdukModularKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Dinding Bangunan Modular', url: 'https://www.betonjayareadymix.com/p/daftar-produk-dinding-bangunan-modular.html' },
+                { name: 'Perbandingan Produk Dinding Bangunan Modular', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-dinding-modular.html' },
+                { name: 'Beton Ringan', url: 'https://www.betonjayareadymix.com/p/beton-ringan.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+     if (urlMappingBetonRinganFromMoneyMasterToMoneyChild[cleanUrlProdukModularKons]) {
+        generateBreadcrumbShared(
+            urlMappingBetonRinganFromMoneyMasterToMoneyChild,
+            cleanUrlProdukModularKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Dinding Bangunan Modular', url: 'https://www.betonjayareadymix.com/p/daftar-produk-dinding-bangunan-modular.html' },
+                { name: 'Perbandingan Produk Dinding Bangunan Modular', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-dinding-modular.html' },
+                { name: 'Beton Ringan', url: 'https://www.betonjayareadymix.com/p/beton-ringan.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
     // ───────────────────────────────────────────────────────
     // [BLOK 3] PANEL BETON
     // ───────────────────────────────────────────────────────
