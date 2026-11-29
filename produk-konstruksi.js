@@ -192,6 +192,33 @@ const urlMappingPerbandinganProdukDindingModularFromSub1ToMoneyMaster = {
 const urlMappingProdukPelabuhanFromSub1MoneyMaster = {
     "https://www.betonjayareadymix.com/p/produk-pelabuhan.html": "Produk Pelabuhan"
 };
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: produk-pelabuhan (Money-Master)
+// ➔ CHILD: Money-Page (Kategori Produk Utama Pelabuhan/Dermaga)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingProdukPelabuhanFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/sheet-pile-dermaga.html": "Sheet Pile Dermaga",
+  "https://www.betonjayareadymix.com/p/ponton-dermaga.html": "Ponton Dermaga",
+  "https://www.betonjayareadymix.com/p/dermaga-apung-modular.html": "Dermaga Apung Modular"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: sheet-pile-dermaga (Money-Page)
+// ➔ CHILD: Variant (Komponen & Sistem Pendukung)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingSheetPileDermagaFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/p/kerangka-baja-dermaga.html": "Kerangka Baja Dermaga",
+  "https://www.betonjayareadymix.com/p/sistem-proteksi-dermaga.html": "Sistem Proteksi Dermaga" // Fender, dll
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: produk-pelabuhan (Money-Master)
+// ➔ CHILD: Variant (Peralatan Umum yang tidak spesifik ke 1 MP)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingProdukPelabuhanFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/p/crane-dermaga.html": "Crane Dermaga",
+  "https://www.betonjayareadymix.com/p/alat-bongkar-muat-pelabuhan.html": "Alat Bongkar Muat Pelabuhan"
+};
+/*
 const urlMappingProdukPelabuhanFromMoneyMasterMoneyPage = {
     "https://www.betonjayareadymix.com/p/sistem-proteksi-dermaga.html": "Sistem Proteksi Dermaga",
     "https://www.betonjayareadymix.com/p/dermaga-apung-modular.html": "Dermaga Apung Modular",
@@ -201,6 +228,7 @@ const urlMappingProdukPelabuhanFromMoneyMasterMoneyPage = {
     "https://www.betonjayareadymix.com/p/kerangka-baja-dermaga.html": "Kerangka Baja Dermaga",
     "https://www.betonjayareadymix.com/p/sheet-pile-dermaga.html": "Sheet Pile Dermaga"
 };
+*/
 
 // ============================================================
 // [VARIANT] - PRODUK CUSTOM KHUSUS
@@ -253,7 +281,10 @@ const urlMappingProdukCustom = {
         urlMappingPerbandinganProdukDindingModularFromSub1ToMoneyMaster,
         urlMappingProdukPelabuhanPesisirFromSub2Sub1,
         urlMappingProdukPelabuhanFromSub1MoneyMaster,
-        urlMappingProdukPelabuhanFromMoneyMasterMoneyPage,
+        urlMappingProdukPelabuhanFromMoneyMasterToMoneyPage,
+        urlMappingSheetPileDermagaFromMoneyPageToVariant,
+        urlMappingProdukPelabuhanFromMoneyMasterToVariant,
+        
         urlMappingProdukCustomKhususFromSub2Sub1,
         // ✅ FIX: mapping ProdukCustom sekarang dimasukkan
         urlMappingProdukCustom
@@ -666,11 +697,10 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-
    
-    if (urlMappingProdukPelabuhanFromMoneyMasterMoneyPage[cleanUrlProdukKons]) {
+    if (urlMappingProdukPelabuhanFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukPelabuhanFromMoneyMasterMoneyPage,
+            urlMappingProdukPelabuhanFromMoneyMasterToMoneyPage,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
@@ -681,7 +711,34 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-
+    if (urlMappingSheetPileDermagaFromMoneyPageToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingSheetPileDermagaFromMoneyPageToVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Pelabuhan Pesisir', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pelabuhan-pesisir.html' },
+                { name: 'Perbandingan Produk Pelabuhan Pesisir', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pelabuhan-pesisir.html' },
+                { name: 'Produk Pelabuhan', url: 'https://www.betonjayareadymix.com/p/produk-pelabuhan.html' },
+                { name: 'Sheet Pile Dermaga', url: 'https://www.betonjayareadymix.com/p/sheet-pile-dermaga.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingProdukPelabuhanFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingProdukPelabuhanFromMoneyMasterToVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Pelabuhan Pesisir', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pelabuhan-pesisir.html' },
+                { name: 'Perbandingan Produk Pelabuhan Pesisir', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pelabuhan-pesisir.html' },
+                { name: 'Produk Pelabuhan', url: 'https://www.betonjayareadymix.com/p/produk-pelabuhan.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+   
     // ───────────────────────────────────────────────────────
     // [BLOK 5] MONEY_PAGE — HALAMAN SPESIFIK (6 level)
     // ───────────────────────────────────────────────────────
