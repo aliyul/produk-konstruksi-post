@@ -26,7 +26,7 @@ const urlMappingProdukKonstruksiFromPillarSub2 = {
     "https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html": "Daftar Produk Saluran Drainase",
     "https://www.betonjayareadymix.com/p/daftar-produk-jalan-lantai.html": "Daftar Produk Jalan Lantai",
     "https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html": "Daftar Produk Pondasi",
-    "https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html": "Daftar Produk Jembatan",
+    "https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html": "Daftar Produk Jembatan & FlyOver",
     "https://www.betonjayareadymix.com/p/daftar-produk-dinding-bangunan-modular.html": "Daftar Produk Dinding Bangunan Modular",
     "https://www.betonjayareadymix.com/p/daftar-produk-pelabuhan-pesisir.html": "Daftar Produk Pelabuhan Pesisir",
     "https://www.betonjayareadymix.com/p/daftar-produk-custom-khusus.html": "Daftar Produk Custom Khusus"
@@ -54,7 +54,7 @@ const urlMappingProdukPondasiStrukturFromSub2Sub1 = {
     "https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html": "Perbandingan Produk Pondasi"
 };
 const urlMappingProdukJembatanFlyoverFromSub2Sub1 = {
-    "https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan.html": "Perbandingan Produk Jembatan"
+    "https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html": "Perbandingan Produk Jembatan & Flyover"
 };
 const urlMappingProdukDindingBangunanModularFromSub2Sub1 = {
     "https://www.betonjayareadymix.com/p/perbandingan-produk-dinding-modular.html": "Perbandingan Produk Dinding Bangunan Modular"
@@ -163,6 +163,7 @@ const urlMappingTiangPancangFromMoneyMaster1MoneyPage = {
 // ➔ CHILD: Money-Master
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html": "Produk Jembatan Flyover",
   "https://www.betonjayareadymix.com/p/jual-jembatan-girder.html": "Jual Jembatan Girder"
 };
 // ═════════════════════════════════════════════════════════════════════
@@ -173,14 +174,12 @@ const urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/p/harga-jembatan-girder-per-unit.html": "Harga Jembatan Girder Per Unit"
 };
 // ═════════════════════════════════════════════════════════════════════
-// 📂 PARENT: jual-jembatan-girder (Money-Master)
-// ➔ CHILD: Variant (Kategori Tipe & Material Utama)
+// 📂 PARENT: produk-jembatan-flyover (Money-Master)
+// ➔ CHILD: Money-Page (Produk Utama & Pricing Hub)
 // ═════════════════════════════════════════════════════════════════════
-const urlMappingJualJembatanGirderFromMoneyMasterToVariant = {
-  "https://www.betonjayareadymix.com/p/harga-jembatan-box-girder.html": "Harga Jembatan Box Girder",
-  "https://www.betonjayareadymix.com/p/harga-jembatan-beton-prategang.html": "Harga Jembatan Beton Prategang",
-  "https://www.betonjayareadymix.com/p/harga-jembatan-girder-baja.html": "Harga Jembatan Girder Baja",
-  "https://www.betonjayareadymix.com/p/harga-jembatan-girder-beton.html": "Harga Jembatan Girder Beton"
+const urlMappingProdukJembatanFlyoverFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2022/02/flyover-beton-precast.html": "Flyover Beton Precast",
+  "https://www.betonjayareadymix.com/2022/02/harga-jembatan-flyover.html": "Harga Jembatan Flyover"
 };
 
 // ═════════════════════════════════════════════════════════════════════
@@ -287,7 +286,7 @@ const urlMappingProdukCustom = {
         urlMappingProdukJembatanFlyoverFromSub2Sub1,
         urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster,
         urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage,
-        urlMappingJualJembatanGirderFromMoneyMasterToVariant,
+        urlMappingProdukJembatanFlyoverFromMoneyMasterToMoneyPage,
         
         urlMappingProdukDindingBangunanModularFromSub2Sub1,
         urlMappingPerbandinganProdukDindingModularFromSub1ToMoneyMaster,
@@ -462,7 +461,7 @@ function initProdukKonsPillar() {
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html' }
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -617,8 +616,8 @@ function initProdukKonsPillar() {
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html' },
-                { name: 'Perbandingan Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan.html' }
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -791,27 +790,30 @@ function initProdukKonsPillar() {
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html' },
-                { name: 'Perbandingan Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan.html' },
-                { name: 'Jual Jembatan Girder', url: 'https://www.betonjayareadymix.com/p/jual-jembatan-girder.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-    if (urlMappingJualJembatanGirderFromMoneyMasterToVariant[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingJualJembatanGirderFromMoneyMasterToVariant,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html' },
-                { name: 'Perbandingan Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan.html' },
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
                 { name: 'Jual Jembatan Girder', url: 'https://www.betonjayareadymix.com/p/jual-jembatan-girder.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
     }
 
+
+  if (urlMappingProdukJembatanFlyoverFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingProdukJembatanFlyoverFromMoneyMasterToMoneyPage,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
+                { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+   
+    
     // ───────────────────────────────────────────────────────
     // [BLOK 6] PRODUK CUSTOM KHUSUS
     // ───────────────────────────────────────────────────────
