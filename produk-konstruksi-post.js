@@ -367,42 +367,34 @@ const urlMappingProdukJualAlatKonstruksiRinganPost = {
     "https://www.betonjayareadymix.com/2019/02/perawatan-alat-konstruksi-ringan.html": "Perawatan Alat Konstruksi Ringan"
 };
 
-// ============================================================
-// 📁 PRODUK JEMBATAN FLYOVER — Standar & Spesifikasi
-// ⚠️ FIX: mapping ini sebelumnya TIDAK dimasukkan ke urlMappingGabungan
-// ============================================================
-const urlMappingProdukJembatanFlyoverStandarSpesifikasiFlyoverPost = {
-    // [MONEY_MASTER]
-    "https://www.betonjayareadymix.com/2022/02/harga-jembatan-flyover.html": "Harga Jembatan Flyover",
-    // [SUB2]
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: produk-jembatan-flyover (Money-Master)
+// ➔ CHILD: Variant (Tipe, Metode, Jasa, & Siklus Hidup)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant = {
     "https://www.betonjayareadymix.com/2022/02/spesifikasi-jembatan-flyover.html": "Spesifikasi Jembatan Flyover",
-    "https://www.betonjayareadymix.com/2022/02/standar-konstruksi-flyover.html": "Standar Konstruksi Flyover"
+    
+  // Tipe Material
+  "https://www.betonjayareadymix.com/2022/02/flyover-baja.html": "Flyover Baja",
+  
+  // Metode & Standar
+  "https://www.betonjayareadymix.com/2022/02/konstruksi-flyover-cepat.html": "Konstruksi Flyover Cepat",
+  "https://www.betonjayareadymix.com/2022/02/standar-konstruksi-flyover.html": "Standar Konstruksi Flyover",
+  
+  // Layanan & Komersial
+  "https://www.betonjayareadymix.com/2022/02/kontraktor-jembatan-flyover.html": "Kontraktor Jembatan Flyover",
+  "https://www.betonjayareadymix.com/2022/02/tender-proyek-jembatan-flyover.html": "Tender Proyek Jembatan Flyover",
+  
+  // Siklus Hidup (Lifecycle)
+  "https://www.betonjayareadymix.com/2022/02/perawatan-jembatan-flyover.html": "Perawatan Jembatan Flyover"
 };
-
-// ============================================================
-// 📁 PRODUK JEMBATAN FLYOVER — Layanan & Proyek
-// ⚠️ FIX: mapping ini sebelumnya TIDAK dimasukkan ke urlMappingGabungan
-// ============================================================
-const urlMappingProdukJembatanFlyoverLayananProyekFlyoverPost = {
-    // [MONEY_CHILD]
-    "https://www.betonjayareadymix.com/2022/02/perawatan-jembatan-flyover.html": "Perawatan Jembatan Flyover",
-    "https://www.betonjayareadymix.com/2022/02/konstruksi-flyover-cepat.html": "Konstruksi Flyover Cepat",
-    "https://www.betonjayareadymix.com/2022/02/kontraktor-jembatan-flyover.html": "Kontraktor Jembatan Flyover",
-    // [SUB2]
-    "https://www.betonjayareadymix.com/2022/02/tender-proyek-jembatan-flyover.html": "Tender Proyek Jembatan Flyover"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: produk-jembatan-flyover (Money-Master)
+// ➔ CHILD: Sub-Variant (Detail Teknis & Desain Spesifik)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant = {
+  "https://www.betonjayareadymix.com/2022/02/desain-jembatan-layang.html": "Desain Jembatan Layang" // ✅ URL 3
 };
-
-// ============================================================
-// 📁 PRODUK JEMBATAN FLYOVER — Tipe & Material
-// ⚠️ FIX: mapping ini sebelumnya TIDAK dimasukkan ke urlMappingGabungan
-// ============================================================
-const urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost = {
-    // [SUB2]
-    "https://www.betonjayareadymix.com/2022/02/desain-jembatan-layang.html": "Desain Jembatan Layang",
-    "https://www.betonjayareadymix.com/2022/02/flyover-beton-precast.html": "Flyover Beton Precast",
-    "https://www.betonjayareadymix.com/2022/02/flyover-baja.html": "Flyover Baja"
-};
-
 // ═══════════════════════════════════════════════════════════
 // [BAGIAN 2] EARLY EXIT — PENDEKATAN C
 // ═══════════════════════════════════════════════════════════
@@ -420,9 +412,9 @@ const urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost = {
         urlMappingProdukJualAlatBerat,
         urlMappingProdukJualAlatKonstruksiRinganPost,
         // ✅ FIX: mapping Flyover yang sebelumnya hilang
-        urlMappingProdukJembatanFlyoverStandarSpesifikasiFlyoverPost,
-        urlMappingProdukJembatanFlyoverLayananProyekFlyoverPost,
-        urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost
+        urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant,
+        urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant
+
     ];
 
     var foundIndex = -1;
@@ -562,47 +554,34 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 8] PRODUK JEMBATAN FLYOVER — Standar & Spesifikasi
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJembatanFlyoverStandarSpesifikasiFlyoverPost[cleanUrlProdukKons]) {
+    if (urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJembatanFlyoverStandarSpesifikasiFlyoverPost,
+            urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
+                { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
                 { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
     }
 
-    // ───────────────────────────────────────────────────────
-    // [BLOK 9] PRODUK JEMBATAN FLYOVER — Layanan & Proyek
-    // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJembatanFlyoverLayananProyekFlyoverPost[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukJembatanFlyoverLayananProyekFlyoverPost,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
 
-    // ───────────────────────────────────────────────────────
-    // [BLOK 10] PRODUK JEMBATAN FLYOVER — Tipe & Material
-    // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukJembatanFlyoverTipeMaterialFlyoverPost,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
 }
 
 // ═══════════════════════════════════════════════════════════
