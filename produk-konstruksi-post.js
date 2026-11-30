@@ -128,9 +128,160 @@ const urlMappingProdukTiangPancangBeton = {
     "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-precast.html": "Tiang Pancang Beton Precast",
     "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-diameter-30-cm.html": "Tiang Pancang Beton Diameter 30 Cm",
     "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-pondasi-rumah.html": "Tiang Pancang Beton Pondasi Rumah",
-    "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton-per-batang.html": "Harga Tiang Pancang Beton Per Batang"
+     "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton-per-batang.html": "Harga Tiang Pancang Beton Per Batang"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-alat-berat (Money-Master)
+// ➔ CHILD: Money-Page (Pricing Hub)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualAlatBeratFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2019/02/daftar-harga-alat-berat.html": "Daftar Harga Alat Berat"
 };
 
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-alat-berat (Money-Master)
+// ➔ CHILD: Variant (Kondisi, Tipe Alat, Merek, & Aplikasi)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualAlatBeratFromMoneyMasterToVariant = {
+  // ── GRUP 1: KONDISI & UMUM ──
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-bekas-murah.html": "Jual Alat Berat Bekas Murah",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-bekas.html": "Jual Alat Berat Bekas",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-baru.html": "Jual Alat Berat Baru",
+  "https://www.betonjayareadymix.com/2019/02/jual-beli-alat-berat.html": "Jual Beli Alat Berat",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-murah.html": "Harga Alat Berat Murah",
+  "https://www.betonjayareadymix.com/2019/02/harga-1-unit-alat-berat.html": "Harga 1 Unit Alat Berat",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-terbaru.html": "Harga Alat Berat Terbaru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-baru.html": "Harga Alat Berat Baru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-bekas.html": "Harga Alat Berat Bekas",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-terkecil.html": "Harga Alat Berat Terkecil",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-tambang.html": "Jual Alat Berat Tambang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-tambang.html": "Alat Berat Tambang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-tambang-batu-bara.html": "Alat Berat Tambang Batu Bara",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-pertambangan.html": "Harga Alat Berat Pertambangan",
+
+  // ── GRUP 2: EXCAVATOR & BEKO ──
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-excavator.html": "Jual Alat Berat Excavator",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-excavator-bekas.html": "Jual Alat Berat Excavator Bekas",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-excavator-hitachi.html": "Jual Alat Berat Excavator Hitachi",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-excavator-kobelco.html": "Jual Alat Berat Excavator Kobelco",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator.html": "Harga Alat Berat Excavator",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator-baru.html": "Harga Alat Berat Excavator Baru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator-hitachi.html": "Harga Alat Berat Excavator Hitachi",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator-komatsu.html": "Harga Alat Berat Excavator Komatsu",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator-sany.html": "Harga Alat Berat Excavator Sany",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-excavator-mini.html": "Harga Alat Berat Excavator Mini",
+  "https://www.betonjayareadymix.com/2019/02/jual-beko.html": "Jual Beko",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-beko.html": "Harga Alat Berat Beko",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-beko-hitachi.html": "Harga Alat Berat Beko Hitachi",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-beko.html": "Alat Berat Beko",
+
+  // ── GRUP 3: ALAT BERAT SPESIFIK (Tipe & Fungsi) ──
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-asphalt-distributor.html": "Harga Alat Berat Asphalt Distributor",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-tiang-pancang.html": "Harga Alat Tiang Pancang",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-lift-barang.html": "Harga Alat Lift Barang",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-bulldozer.html": "Harga Alat Berat Bulldozer",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-bulldozer-baru.html": "Harga Alat Berat Bulldozer Baru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-crane.html": "Harga Alat Berat Crane",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-forklift.html": "Harga Alat Berat Forklift",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-wheel-loader.html": "Harga Alat Berat Wheel Loader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-motor-grader.html": "Harga Alat Berat Motor Grader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-grader.html": "Harga Alat Berat Grader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-loader.html": "Harga Alat Berat Loader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-backhoe-loader.html": "Harga Alat Berat Backhoe Loader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-dump-truck.html": "Harga Alat Berat Dump Truck",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-boom-lift.html": "Harga Alat Berat Boom Lift",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-vibro.html": "Harga Alat Berat Vibro",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-roller.html": "Harga Alat Berat Roller",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-asphalt-mixing-plant.html": "Harga Alat Berat Asphalt Mixing Plant",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-asphalt-paver-finisher.html": "Harga Alat Berat Asphalt Paver Finisher",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-asphalt-sprayer.html": "Harga Alat Berat Asphalt Sprayer",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-aspal.html": "Harga Alat Berat Aspal",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-wales-baru.html": "Harga Alat Berat Wales Baru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-sheep-foot-tamping.html": "Harga Alat Berat Sheep Foot Tamping",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-three-wheel-macadam.html": "Harga Alat Berat Three Wheel Macadam",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-track-loader.html": "Harga Alat Berat Track Loader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-drum-handler.html": "Harga Alat Berat Drum Handler",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-skid-steer-loader.html": "Harga Alat Berat Skid Steer Loader",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-mini.html": "Harga Alat Berat Mini",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-mini-bekas.html": "Harga Alat Berat Mini Bekas",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-hydraulic-jack-in-pile.html": "Harga Alat Hydraulic Jack In Pile",
+  
+  // ── GRUP 4: APLIKASI & FUNGSI ──
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-wales.html": "Alat Berat Wales",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-grader.html": "Alat Berat Grader",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-caterpillar.html": "Alat Berat Caterpillar",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-crane.html": "Alat Berat Crane",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-loader.html": "Alat Berat Loader",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-excavator.html": "Alat Berat Excavator",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-meratakan-jalan.html": "Alat Berat untuk Meratakan Jalan",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-angkat-barang.html": "Alat Berat untuk Angkat Barang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-pembersihan-lahan.html": "Alat Berat untuk Pembersihan Lahan",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-pemadatan-tanah.html": "Alat Berat untuk Pemadatan Tanah",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-meratakan-tanah.html": "Alat Berat untuk Meratakan Tanah",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-untuk-meratakan-aspal.html": "Alat Berat untuk Meratakan Aspal",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-tandem-roller.html": "Alat Berat Tandem Roller",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-roller.html": "Alat Berat Roller",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-sumitomo.html": "Alat Berat Sumitomo",
+  "https://www.betonjayareadymix.com/2019/02/alat-alat-berat-untuk-pembuatan-jalan.html": "Alat-alat Berat untuk Pembuatan Jalan",
+  "https://www.betonjayareadymix.com/2019/02/alat-alat-berat-konstruksi.html": "Alat-alat Berat Konstruksi",
+
+  // ── GRUP 5: MEREK SPESIFIK ──
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-sumitomo.html": "Harga Alat Berat Sumitomo",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-caterpillar.html": "Harga Alat Berat Caterpillar",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-kobelco.html": "Harga Alat Berat Kobelco",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-kobelco-baru.html": "Harga Alat Berat Kobelco Baru",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-komatsu.html": "Harga Alat Berat Komatsu",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-hitachi.html": "Harga Alat Berat Hitachi",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-sany.html": "Harga Alat Berat Sany",
+
+  // ── GRUP 6: ALAT BOR & TAMBANG ──
+  "https://www.betonjayareadymix.com/2019/03/harga-mesin-bor-tambang.html": "Harga Mesin Bor Tambang",
+  "https://www.betonjayareadymix.com/2019/03/jual-mesin-bor-tambang.html": "Jual Mesin Bor Tambang",
+  "https://www.betonjayareadymix.com/2019/03/harga-alat-bor-tambang.html": "Harga Alat Bor Tambang",
+  "https://www.betonjayareadymix.com/2019/03/jual-alat-bor-tambang.html": "Jual Alat Bor Tambang",
+  "https://www.betonjayareadymix.com/2019/03/core-drill-bor-tambang.html": "Core Drill Bor Tambang",
+  "https://www.betonjayareadymix.com/2019/03/harga-mesin-bor-hidrolik-tambang.html": "Harga Mesin Bor Hidrolik Tambang",
+
+  // ── GRUP 7: UKURAN PC ──
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-pc-75.html": "Harga Alat Berat PC 75",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-pc-100.html": "Harga Alat Berat PC 100",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-berat-pc-200.html": "Harga Alat Berat PC 200"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-alat-berat (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal Alat Berat)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualAlatBeratFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-jakarta.html": "Jual Alat Berat Jakarta",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-bandung.html": "Jual Alat Berat Bandung",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-tangerang.html": "Jual Alat Berat Tangerang",
+  "https://www.betonjayareadymix.com/2019/02/jual-beli-alat-berat-terdekat.html": "Jual Beli Alat Berat Terdekat",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-terdekat.html": "Alat Berat Terdekat",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-berat-bekas-jakarta.html": "Jual Alat Berat Bekas Jakarta",
+  
+  // Kota/Kabupaten Spesifik
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-pandeglang.html": "Alat Berat Pandeglang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-di-serang.html": "Alat Berat di Serang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-cilegon.html": "Alat Berat Cilegon",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-pangandaran.html": "Alat Berat Pangandaran",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-kuningan.html": "Alat Berat Kuningan",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-indramayu.html": "Alat Berat Indramayu",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-cianjur.html": "Alat Berat Cianjur",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-ciamis.html": "Alat Berat Ciamis",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-cirebon.html": "Alat Berat Cirebon",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-garut.html": "Alat Berat Garut",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-tasikmalaya.html": "Alat Berat Tasikmalaya",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-sumedang.html": "Alat Berat Sumedang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-majalengka.html": "Alat Berat Majalengka",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-purwakarta.html": "Alat Berat Purwakarta",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-karawang.html": "Alat Berat Karawang",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-depok.html": "Alat Berat Depok",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-bekasi.html": "Alat Berat Bekasi",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-bogor.html": "Alat Berat Bogor",
+  "https://www.betonjayareadymix.com/2019/02/alat-berat-lebak.html": "Alat Berat Lebak"
+};
+
+/*
 // ============================================================
 // 📁 PRODUK JUAL ALAT BERAT
 // Parent: Produk Alat Konstruksi (/p/produk-alat-konstruksi.html)
@@ -251,7 +402,9 @@ const urlMappingProdukJualAlatBerat = {
     "https://www.betonjayareadymix.com/2019/02/alat-berat-bogor.html": "Alat Berat Bogor",
     "https://www.betonjayareadymix.com/2019/02/alat-berat-lebak.html": "Alat Berat Lebak"
 };
+*/
 
+/*
 // ============================================================
 // 📁 PRODUK JUAL ALAT BERAT TAMBANG
 // ============================================================
@@ -269,7 +422,9 @@ const urlMappingProdukJualAlatBeratTambang = {
     "https://www.betonjayareadymix.com/2019/03/core-drill-bor-tambang.html": "Core Drill Bor Tambang",
     "https://www.betonjayareadymix.com/2019/03/harga-mesin-bor-hidrolik-tambang.html": "Harga Mesin Bor Hidrolik Tambang"
 };
+*/
 
+/*
 // ============================================================
 // 📁 PRODUK JUAL ALAT KONSTRUKSI RINGAN
 // ============================================================
@@ -366,6 +521,120 @@ const urlMappingProdukJualAlatKonstruksiRinganPost = {
     "https://www.betonjayareadymix.com/2019/02/standar-keamanan-alat-konstruksi-ringan.html": "Standar Keamanan Alat Konstruksi Ringan",
     "https://www.betonjayareadymix.com/2019/02/perawatan-alat-konstruksi-ringan.html": "Perawatan Alat Konstruksi Ringan"
 };
+*/
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-alat-konstruksi-ringan (Money-Master)
+// ➔ CHILD: Variant (Alat Ringan, Harga, & Perawatan)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualAlatKonstruksiRinganFromMoneyMasterToVariant = {
+  // ── GRUP 1: UMUM & PANDUAN ──
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-murah.html": "Jual Alat Konstruksi Ringan Murah",
+  "https://www.betonjayareadymix.com/2019/02/harga-alat-konstruksi-ringan.html": "Harga Alat Konstruksi Ringan",
+  "https://www.betonjayareadymix.com/2019/02/cara-memilih-alat-konstruksi-ringan.html": "Cara Memilih Alat Konstruksi Ringan",
+  "https://www.betonjayareadymix.com/2019/02/standar-keamanan-alat-konstruksi-ringan.html": "Standar Keamanan Alat Konstruksi Ringan",
+  "https://www.betonjayareadymix.com/2019/02/perawatan-alat-konstruksi-ringan.html": "Perawatan Alat Konstruksi Ringan",
+
+  // ── GRUP 2: BETON & PASANG ──
+  "https://www.betonjayareadymix.com/2019/02/harga-molen-beton.html": "Harga Molen Beton",
+  "https://www.betonjayareadymix.com/2019/02/jual-molen-beton.html": "Jual Molen Beton",
+  "https://www.betonjayareadymix.com/2019/02/molen-beton.html": "Molen Beton",
+  "https://www.betonjayareadymix.com/2019/02/harga-vibrator-beton.html": "Harga Vibrator Beton",
+  "https://www.betonjayareadymix.com/2019/02/jual-vibrator-beton.html": "Jual Vibrator Beton",
+  "https://www.betonjayareadymix.com/2019/02/vibrator-beton.html": "Vibrator Beton",
+  "https://www.betonjayareadymix.com/2019/02/harga-concrete-cutter.html": "Harga Concrete Cutter",
+  "https://www.betonjayareadymix.com/2019/02/jual-concrete-cutter.html": "Jual Concrete Cutter",
+  "https://www.betonjayareadymix.com/2019/02/concrete-cutter.html": "Concrete Cutter",
+  "https://www.betonjayareadymix.com/2019/02/harga-concrete-pump.html": "Harga Concrete Pump",
+  "https://www.betonjayareadymix.com/2019/02/jual-concrete-pump.html": "Jual Concrete Pump",
+  "https://www.betonjayareadymix.com/2019/02/concrete-pump.html": "Concrete Pump",
+  "https://www.betonjayareadymix.com/2019/02/harga-stamper-kuda.html": "Harga Stamper Kuda",
+  "https://www.betonjayareadymix.com/2019/02/jual-stamper-kuda.html": "Jual Stamper Kuda",
+  "https://www.betonjayareadymix.com/2019/02/stamper-kuda.html": "Stamper Kuda",
+  "https://www.betonjayareadymix.com/2019/02/harga-compactor-roller-ringan.html": "Harga Compactor Roller Ringan",
+  "https://www.betonjayareadymix.com/2019/02/jual-compactor-roller-ringan.html": "Jual Compactor Roller Ringan",
+  "https://www.betonjayareadymix.com/2019/02/compactor-roller.html": "Compactor Roller",
+  "https://www.betonjayareadymix.com/2019/02/harga-bobok-beton.html": "Harga Bobok Beton",
+  "https://www.betonjayareadymix.com/2019/02/jual-bobok-beton.html": "Jual Bobok Beton",
+  "https://www.betonjayareadymix.com/2019/02/mesin-bobok-beton.html": "Mesin Bobok Beton",
+
+  // ── GRUP 3: BENGKEL & METAL ──
+  "https://www.betonjayareadymix.com/2019/02/harga-bar-bender.html": "Harga Bar Bender",
+  "https://www.betonjayareadymix.com/2019/02/jual-bar-bender.html": "Jual Bar Bender",
+  "https://www.betonjayareadymix.com/2019/02/bar-bender-besi.html": "Bar Bender Besi",
+  "https://www.betonjayareadymix.com/2019/02/harga-bar-cutter.html": "Harga Bar Cutter",
+  "https://www.betonjayareadymix.com/2019/02/jual-bar-cutter.html": "Jual Bar Cutter",
+  "https://www.betonjayareadymix.com/2019/02/bar-cutter-besi.html": "Bar Cutter Besi",
+
+  // ── GRUP 4: POWER TOOLS ──
+  "https://www.betonjayareadymix.com/2019/02/harga-gerinda-tangan.html": "Harga Gerinda Tangan",
+  "https://www.betonjayareadymix.com/2019/02/jual-gerinda-tangan.html": "Jual Gerinda Tangan",
+  "https://www.betonjayareadymix.com/2019/02/gerinda-tangan.html": "Gerinda Tangan",
+  "https://www.betonjayareadymix.com/2019/02/harga-bor-tangan.html": "Harga Bor Tangan",
+  "https://www.betonjayareadymix.com/2019/02/jual-bor-tangan.html": "Jual Bor Tangan",
+  "https://www.betonjayareadymix.com/2019/02/mesin-bor-tangan.html": "Mesin Bor Tangan",
+  "https://www.betonjayareadymix.com/2019/02/harga-jackhammer.html": "Harga Jackhammer",
+  "https://www.betonjayareadymix.com/2019/02/jual-jackhammer.html": "Jual Jackhammer",
+  "https://www.betonjayareadymix.com/2019/02/jackhammer-beton.html": "Jackhammer Beton",
+
+  // ── GRUP 5: ANGKAT & HIDROLIK ──
+  "https://www.betonjayareadymix.com/2019/02/harga-dongkrak-hidrolik.html": "Harga Dongkrak Hidrolik",
+  "https://www.betonjayareadymix.com/2019/02/jual-dongkrak-hidrolik.html": "Jual Dongkrak Hidrolik",
+  "https://www.betonjayareadymix.com/2019/02/alat-dongkrak-hidrolik.html": "Alat Dongkrak Hidrolik",
+  "https://www.betonjayareadymix.com/2019/02/harga-hoist.html": "Harga Hoist",
+  "https://www.betonjayareadymix.com/2019/02/jual-hoist.html": "Jual Hoist",
+  "https://www.betonjayareadymix.com/2019/02/hoist-angkat-barang.html": "Hoist Angkat Barang",
+
+  // ── GRUP 6: SCAFFOLDING & FORMWORK ──
+  "https://www.betonjayareadymix.com/2019/02/harga-scaffolding.html": "Harga Scaffolding",
+  "https://www.betonjayareadymix.com/2019/02/jual-scaffolding.html": "Jual Scaffolding",
+  "https://www.betonjayareadymix.com/2019/02/scaffolding-besi.html": "Scaffolding Besi",
+  "https://www.betonjayareadymix.com/2019/02/harga-steger.html": "Harga Steger",
+  "https://www.betonjayareadymix.com/2019/02/jual-steger.html": "Jual Steger",
+  "https://www.betonjayareadymix.com/2019/02/steger-bangunan.html": "Steger Bangunan",
+
+  // ── GRUP 7: FINISHING ──
+  "https://www.betonjayareadymix.com/2019/02/harga-concrete-trowel.html": "Harga Concrete Trowel",
+  "https://www.betonjayareadymix.com/2019/02/jual-concrete-trowel.html": "Jual Concrete Trowel",
+  "https://www.betonjayareadymix.com/2019/02/concrete-trowel.html": "Concrete Trowel",
+  "https://www.betonjayareadymix.com/2019/02/harga-power-trowel.html": "Harga Power Trowel",
+  "https://www.betonjayareadymix.com/2019/02/jual-power-trowel.html": "Jual Power Trowel",
+  "https://www.betonjayareadymix.com/2019/02/power-trowel.html": "Power Trowel",
+
+  // ── GRUP 8: UTILITAS & MESIN PENDUKUNG ──
+  "https://www.betonjayareadymix.com/2019/02/harga-generator-set.html": "Harga Generator Set",
+  "https://www.betonjayareadymix.com/2019/02/jual-generator-set.html": "Jual Generator Set",
+  "https://www.betonjayareadymix.com/2019/02/genset-konstruksi.html": "Genset Konstruksi",
+  "https://www.betonjayareadymix.com/2019/02/jual-water-pump.html": "Jual Water Pump",
+  "https://www.betonjayareadymix.com/2019/02/harga-water-pump.html": "Harga Water Pump",
+  "https://www.betonjayareadymix.com/2019/02/water-pump-konstruksi.html": "Water Pump Konstruksi",
+  "https://www.betonjayareadymix.com/2019/02/jual-kompresor-angin.html": "Jual Kompresor Angin",
+  "https://www.betonjayareadymix.com/2019/02/harga-kompresor-angin.html": "Harga Kompresor Angin",
+  "https://www.betonjayareadymix.com/2019/02/kompresor-angin.html": "Kompresor Angin",
+  "https://www.betonjayareadymix.com/2019/02/harga-las-listrik.html": "Harga Las Listrik",
+  "https://www.betonjayareadymix.com/2019/02/jual-las-listrik.html": "Jual Las Listrik",
+  "https://www.betonjayareadymix.com/2019/02/mesin-las-konstruksi.html": "Mesin Las Konstruksi",
+  "https://www.betonjayareadymix.com/2019/02/harga-roda-kontraktor.html": "Harga Roda Kontraktor",
+  "https://www.betonjayareadymix.com/2019/02/jual-roda-kontraktor.html": "Jual Roda Kontraktor"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-alat-konstruksi-ringan (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal Alat Ringan)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualAlatKonstruksiRinganFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-jakarta.html": "Jual Alat Konstruksi Ringan Jakarta",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-bogor.html": "Jual Alat Konstruksi Ringan Bogor",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-depok.html": "Jual Alat Konstruksi Ringan Depok",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-tangerang.html": "Jual Alat Konstruksi Ringan Tangerang",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-bekasi.html": "Jual Alat Konstruksi Ringan Bekasi",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-bandung.html": "Jual Alat Konstruksi Ringan Bandung",
+  "https://www.betonjayareadymix.com/2019/02/jual-alat-konstruksi-ringan-surabaya.html": "Jual Alat Konstruksi Ringan Surabaya",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-jakarta.html": "Alat Konstruksi Ringan Jakarta",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-bogor.html": "Alat Konstruksi Ringan Bogor",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-depok.html": "Alat Konstruksi Ringan Depok",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-tangerang.html": "Alat Konstruksi Ringan Tangerang",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-bekasi.html": "Alat Konstruksi Ringan Bekasi",
+  "https://www.betonjayareadymix.com/2019/02/alat-konstruksi-ringan-bandung.html": "Alat Konstruksi Ringan Bandung"
+};
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jual-jembatan-girder (Money-Master)
 // ➔ CHILD: Variant (Kategori Tipe & Material Utama)
@@ -418,9 +687,11 @@ const urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant = {
     var ALL_MAPPINGS = [
         urlMappingProdukBetonPrecastPost,
         urlMappingProdukTiangPancangBeton,
-        urlMappingProdukJualAlatBeratTambang,
-        urlMappingProdukJualAlatBerat,
-        urlMappingProdukJualAlatKonstruksiRinganPost,
+        urlMappingJualAlatBeratFromMoneyMasterToMoneyChild,
+        urlMappingJualAlatBeratFromMoneyMasterToVariant,
+        urlMappingJualAlatBeratFromMoneyMasterToMoneyPage,
+        urlMappingJualAlatKonstruksiRinganFromMoneyMasterToMoneyChild,
+        urlMappingJualAlatKonstruksiRinganFromMoneyMasterToVariant,
         // ✅ FIX: mapping Flyover yang sebelumnya hilang
         urlMappingJualJembatanGirderFromMoneyMasterToVariant,
         urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant,
@@ -515,16 +786,30 @@ function initProdukKonsPost() {
     }
 
     // ───────────────────────────────────────────────────────
-    // [BLOK 5] PRODUK JUAL ALAT BERAT TAMBANG
+    // [BLOK 5] PRODUK JUAL ALAT BERAT
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJualAlatBeratTambang[cleanUrlProdukKons]) {
+    if (urlMappingJualAlatBeratFromMoneyMasterToMoneyChild[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJualAlatBeratTambang,
+            urlMappingJualAlatBeratFromMoneyMasterToMoneyChild,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' },
-                { name: 'Jual Alat Berat Tambang', url: 'https://www.betonjayareadymix.com/p/jual-alat-berat-tambang.html' }
+                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
+                { name: 'Jual Alat Berat', url: 'https://www.betonjayareadymix.com/p/jual-alat-berat.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingJualAlatBeratFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingJualAlatBeratFromMoneyMasterToVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
+                { name: 'Jual Alat Berat', url: 'https://www.betonjayareadymix.com/p/jual-alat-berat.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -533,13 +818,14 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 6] PRODUK JUAL ALAT BERAT
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJualAlatBerat[cleanUrlProdukKons]) {
+    if (urlMappingJualAlatBeratFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJualAlatBerat,
+            urlMappingJualAlatBeratFromMoneyMasterToMoneyPage,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' },
+                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
                 { name: 'Jual Alat Berat', url: 'https://www.betonjayareadymix.com/p/jual-alat-berat.html' }
             ],
             'PRODUK_KONSTRUKSI'
@@ -549,13 +835,27 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 7] PRODUK JUAL ALAT KONSTRUKSI RINGAN
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukJualAlatKonstruksiRinganPost[cleanUrlProdukKons]) {
+    if (urlMappingJualAlatKonstruksiRinganFromMoneyMasterToMoneyChild[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJualAlatKonstruksiRinganPost,
+            urlMappingJualAlatKonstruksiRinganFromMoneyMasterToMoneyChild,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' },
+                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
+                { name: 'Jual Alat Konstruksi Ringan', url: 'https://www.betonjayareadymix.com/p/jual-alat-konstruksi-ringan.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingJualAlatKonstruksiRinganFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingJualAlatKonstruksiRinganFromMoneyMasterToVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
                 { name: 'Jual Alat Konstruksi Ringan', url: 'https://www.betonjayareadymix.com/p/jual-alat-konstruksi-ringan.html' }
             ],
             'PRODUK_KONSTRUKSI'
