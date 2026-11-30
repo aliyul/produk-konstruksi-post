@@ -366,6 +366,16 @@ const urlMappingProdukJualAlatKonstruksiRinganPost = {
     "https://www.betonjayareadymix.com/2019/02/standar-keamanan-alat-konstruksi-ringan.html": "Standar Keamanan Alat Konstruksi Ringan",
     "https://www.betonjayareadymix.com/2019/02/perawatan-alat-konstruksi-ringan.html": "Perawatan Alat Konstruksi Ringan"
 };
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-jembatan-girder (Money-Master)
+// ➔ CHILD: Variant (Kategori Tipe & Material Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualJembatanGirderFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/2022/02/harga-jembatan-box-girder.html": "Harga Jembatan Box Girder",
+  "https://www.betonjayareadymix.com/2022/02/harga-jembatan-beton-prategang.html": "Harga Jembatan Beton Prategang",
+  "https://www.betonjayareadymix.com/2022/02/harga-jembatan-girder-baja.html": "Harga Jembatan Girder Baja",
+  "https://www.betonjayareadymix.com/2022/02/harga-jembatan-girder-beton.html": "Harga Jembatan Girder Beton"
+};
 
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: produk-jembatan-flyover (Money-Master)
@@ -412,6 +422,7 @@ const urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant = {
         urlMappingProdukJualAlatBerat,
         urlMappingProdukJualAlatKonstruksiRinganPost,
         // ✅ FIX: mapping Flyover yang sebelumnya hilang
+        urlMappingJualJembatanGirderFromMoneyMasterToVariant,
         urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant,
         urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant
 
@@ -554,6 +565,18 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 8] PRODUK JEMBATAN FLYOVER — Standar & Spesifikasi
     // ───────────────────────────────────────────────────────
+    if (urlMappingJualJembatanGirderFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingJualJembatanGirderFromMoneyMasterToVariant,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
+                { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
+                { name: 'Jual Jembatan Girder', url: 'https://www.betonjayareadymix.com/p/jual-jembatan-girder.html' }            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
     if (urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
             urlMappingProdukJembatanFlyoverFromMoneyMasterToVariant,
@@ -562,7 +585,7 @@ function initProdukKonsPost() {
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan-flyover.html' },
                 { name: 'Perbandingan Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan-flyover.html' },
-                { name: 'Produk Jembatan Flyover', url: 'https://www.betonjayareadymix.com/p/produk-jembatan-flyover.html' }
+                { name: 'Jual Jembatan Girder', url: 'https://www.betonjayareadymix.com/p/jual-jembatan-girder.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
