@@ -158,19 +158,29 @@ const urlMappingProdukPondasiFromMoneyMasterMoneyMaster1 = {
 const urlMappingTiangPancangFromMoneyMaster1MoneyPage = {
     "https://www.betonjayareadymix.com/p/tiang-pancang-beton.html": "Tiang Pancang Beton"
 };
-
-// ============================================================
-// [SUB2] - PRODUK JEMBATAN FLYOVER
-// ============================================================
-const urlMappingProdukJembatanFromSub1MoneyMaster = {
-    "https://www.betonjayareadymix.com/p/jual-jembatan-girder.html": "Jual Jembatan Girder"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: perbandingan-produk-jembatan (Sub-Pillar Tipe 1)
+// ➔ CHILD: Money-Master
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/jual-jembatan-girder.html": "Jual Jembatan Girder"
 };
-const urlMappingJualJembatanGirderFromMoneyMasterMoneyPage = {
-    "https://www.betonjayareadymix.com/p/harga-jembatan-girder-per-unit.html": "Harga Jembatan Girder Per Unit",
-    "https://www.betonjayareadymix.com/p/harga-jembatan-beton-prategang.html": "Harga Jembatan Beton Prategang",
-    "https://www.betonjayareadymix.com/p/harga-jembatan-girder-baja.html": "Harga Jembatan Girder Baja",
-    "https://www.betonjayareadymix.com/p/harga-jembatan-girder-beton.html": "Harga Jembatan Girder Beton",
-    "https://www.betonjayareadymix.com/p/harga-jembatan-box-girder.html": "Harga Jembatan Box Girder"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-jembatan-girder (Money-Master)
+// ➔ CHILD: Money-Page (Pricing Hub)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-jembatan-girder-per-unit.html": "Harga Jembatan Girder Per Unit"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jual-jembatan-girder (Money-Master)
+// ➔ CHILD: Variant (Kategori Tipe & Material Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJualJembatanGirderFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/p/harga-jembatan-box-girder.html": "Harga Jembatan Box Girder",
+  "https://www.betonjayareadymix.com/p/harga-jembatan-beton-prategang.html": "Harga Jembatan Beton Prategang",
+  "https://www.betonjayareadymix.com/p/harga-jembatan-girder-baja.html": "Harga Jembatan Girder Baja",
+  "https://www.betonjayareadymix.com/p/harga-jembatan-girder-beton.html": "Harga Jembatan Girder Beton"
 };
 
 // ═════════════════════════════════════════════════════════════════════
@@ -275,8 +285,10 @@ const urlMappingProdukCustom = {
         urlMappingProdukPondasiFromMoneyMasterMoneyMaster1,
         urlMappingTiangPancangFromMoneyMaster1MoneyPage,
         urlMappingProdukJembatanFlyoverFromSub2Sub1,
-        urlMappingProdukJembatanFromSub1MoneyMaster,
-        urlMappingJualJembatanGirderFromMoneyMasterMoneyPage,
+        urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster,
+        urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage,
+        urlMappingJualJembatanGirderFromMoneyMasterToVariant,
+        
         urlMappingProdukDindingBangunanModularFromSub2Sub1,
         urlMappingPerbandinganProdukDindingModularFromSub1ToMoneyMaster,
         urlMappingProdukPelabuhanPesisirFromSub2Sub1,
@@ -599,9 +611,9 @@ function initProdukKonsPillar() {
         );
     }
 
-    if (urlMappingProdukJembatanFromSub1MoneyMaster[cleanUrlProdukKons]) {
+    if (urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJembatanFromSub1MoneyMaster,
+            urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
@@ -773,10 +785,22 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-
-    if (urlMappingJualJembatanGirderFromMoneyMasterMoneyPage[cleanUrlProdukKons]) {
+    if (urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingJualJembatanGirderFromMoneyMasterMoneyPage,
+            urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/daftar-produk-jembatan.html' },
+                { name: 'Perbandingan Produk Jembatan', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-jembatan.html' },
+                { name: 'Jual Jembatan Girder', url: 'https://www.betonjayareadymix.com/p/jual-jembatan-girder.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingJualJembatanGirderFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingJualJembatanGirderFromMoneyMasterToVariant,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
