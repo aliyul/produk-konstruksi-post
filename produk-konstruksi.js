@@ -175,8 +175,8 @@ const urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster = {
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingTiangPancangFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/p/tiang-pancang-beton.html": "Tiang Pancang Beton",
-  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton.html": "Harga Tiang Pancang Beton",
-  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-precast.html": "Tiang Pancang Beton Precast"
+  "https://www.betonjayareadymix.com/p/harga-tiang-pancang-beton.html": "Harga Tiang Pancang Beton",
+  "https://www.betonjayareadymix.com/p/tiang-pancang-beton-precast.html": "Tiang Pancang Beton Precast"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: perbandingan-produk-jembatan (Sub-Pillar Tipe 1)
@@ -719,7 +719,6 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-   
    
     if (urlMappingTiangPancangFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
