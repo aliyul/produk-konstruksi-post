@@ -148,15 +148,15 @@ const urlMappingPerbandinganProdukSaluranDrainaseFromSub1ToMoneyMaster = {
   "https://www.betonjayareadymix.com/p/saluran-beton.html": "Saluran Beton"  
 };
 
-// ============================================================
-// [VARIANT] - PRODUK JALAN LANTAI
-// ============================================================
-const urlMappingProdukJalanLantaiFromSub1MoneyMaster = {
-    "https://www.betonjayareadymix.com/p/paving-block.html": "Paving Block",
-    "https://www.betonjayareadymix.com/p/plat-beton.html": "Plat Beton",
-    "https://www.betonjayareadymix.com/p/grass-block.html": "Grass Block"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: perbandingan-produk-jalan-lantai (Sub-Pillar Tipe 1)
+// ➔ CHILD: Money-Master (3 Kategori Utama Jalan & Lantai)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPerbandinganProdukJalanLantaiFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/paving-block.html": "Paving Block",
+  "https://www.betonjayareadymix.com/p/grass-block.html": "Grass Block",
+  "https://www.betonjayareadymix.com/p/plat-beton.html": "Plat Beton" // ✅ DIMASUKKAN DI SINI
 };
-
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: perbandingan-produk-pondasi (Sub-Pillar Tipe 1)
 // ➔ CHILD: Money-Master (6 Kategori Utama Pondasi)
@@ -296,7 +296,7 @@ const urlMappingProdukCustom = {
         urlMappingProdukSaluranDrainaseFromSub2Sub1,
         urlMappingPerbandinganProdukSaluranDrainaseFromSub1ToMoneyMaster,
         urlMappingProdukJalanLantaiFromSub2Sub1,
-        urlMappingProdukJalanLantaiFromSub1MoneyMaster,
+        urlMappingPerbandinganProdukJalanLantaiFromSub1ToMoneyMaster,
         urlMappingProdukPondasiStrukturFromSub2Sub1,
         urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster,
         urlMappingTiangPancangFromMoneyMasterToMoneyPage,
@@ -586,9 +586,9 @@ function initProdukKonsPillar() {
         );
     }
     
-    if (urlMappingProdukJalanLantaiFromSub1MoneyMaster[cleanUrlProdukKons]) {
+    if (urlMappingPerbandinganProdukJalanLantaiFromSub1ToMoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukJalanLantaiFromSub1MoneyMaster,
+            urlMappingPerbandinganProdukJalanLantaiFromSub1ToMoneyMaster,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
