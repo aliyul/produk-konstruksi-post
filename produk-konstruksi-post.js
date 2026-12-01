@@ -4,6 +4,37 @@
 // ============================================================
 
 console.log('[produk-konstruksi-post] 📄 File loaded, waiting for DOM...');
+//PLANNING KE DEPAN BUAT POST BUAT PRODUK JALAN LANTAI
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: paving-block (Money-Master)
+// ➔ CHILD: Variant / Money Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPavingBlockFromMoneyMasterToVariant = {
+  // Contoh: Tambahkan URL Anda di sini
+  // "https://www.betonjayareadymix.com/2021/04/harga-paving-block.html": "Harga Paving Block",
+  // "https://www.betonjayareadymix.com/2021/04/paving-block-k250.html": "Paving Block K250",
+  // "https://www.betonjayareadymix.com/2021/04/paving-block-ukuran-60x40.html": "Paving Block Ukuran 60x40"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: grass-block (Money-Master)
+// ➔ CHILD: Variant / Money Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingGrassBlockFromMoneyMasterToVariant = {
+  // Contoh: Tambahkan URL Anda di sini
+  // "https://www.betonjayareadymix.com/2021/04/harga-grass-block.html": "Harga Grass Block",
+  // "https://www.betonjayareadymix.com/2021/04/grass-block-untuk-taman.html": "Grass Block Untuk Taman"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: plat-beton (Money-Master)
+// ➔ CHILD: Variant / Money Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPlatBetonFromMoneyMasterToVariant = {
+  // Contoh: Tambahkan URL Anda di sini
+  // "https://www.betonjayareadymix.com/2021/04/harga-plat-beton.html": "Harga Plat Beton",
+  // "https://www.betonjayareadymix.com/2021/04/plat-beton-untuk-jalan.html": "Plat Beton Untuk Jalan"
+};
 
 // ═══════════════════════════════════════════════════════════
 // [BAGIAN 1] DEFINISI SEMUA MAPPING
