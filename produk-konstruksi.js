@@ -156,23 +156,27 @@ const urlMappingProdukJalanLantaiFromSub1MoneyMaster = {
     "https://www.betonjayareadymix.com/p/grass-block.html": "Grass Block"
 };
 
-// ============================================================
-// [VARIANT] - PRODUK PONDASI STRUKTUR
-// ============================================================
-const urlMappingProdukPondasiFromSub1MoneyMaster = {
-    "https://www.betonjayareadymix.com/p/produk-pondasi.html": "Produk Pondasi"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: perbandingan-produk-pondasi (Sub-Pillar Tipe 1)
+// ➔ CHILD: Money-Master (6 Kategori Utama Pondasi)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/tiang-pancang.html": "Tiang Pancang",
+  "https://www.betonjayareadymix.com/p/mini-pile.html": "Mini Pile",
+  "https://www.betonjayareadymix.com/p/bore-pile.html": "Bore Pile",
+  "https://www.betonjayareadymix.com/p/strauss-pile.html": "Strauss Pile",
+  "https://www.betonjayareadymix.com/p/cakar-ayam.html": "Cakar Ayam",
+  "https://www.betonjayareadymix.com/p/pondasi-tapak.html": "Pondasi Tapak",
+    "https://www.betonjayareadymix.com/p/pondasi-sumuran.html": "Pondasi Sumuran"
 };
-const urlMappingProdukPondasiFromMoneyMasterMoneyMaster1 = {
-    "https://www.betonjayareadymix.com/p/tiang-pancang.html": "Tiang Pancang",
-    "https://www.betonjayareadymix.com/p/bore-pile.html": "Bore Pile",
-    "https://www.betonjayareadymix.com/p/mini-pile.html": "Mini Pile",
-    "https://www.betonjayareadymix.com/p/strauss-pile.html": "Strauss Pile",
-    "https://www.betonjayareadymix.com/p/cakar-ayam.html": "Cakar Ayam",
-    "https://www.betonjayareadymix.com/p/pondasi-sumuran.html": "Pondasi Sumuran",
-    "https://www.betonjayareadymix.com/p/pondasi-tapak.html": "Pondasi Tapak"
-};
-const urlMappingTiangPancangFromMoneyMaster1MoneyPage = {
-    "https://www.betonjayareadymix.com/p/tiang-pancang-beton.html": "Tiang Pancang Beton"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: tiang-pancang (Money-Master)
+// ➔ CHILD: Money-Page (Produk Utama & Pricing Hub)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingTiangPancangFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/tiang-pancang-beton.html": "Tiang Pancang Beton",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton.html": "Harga Tiang Pancang Beton",
+  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-precast.html": "Tiang Pancang Beton Precast"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: perbandingan-produk-jembatan (Sub-Pillar Tipe 1)
@@ -293,9 +297,9 @@ const urlMappingProdukCustom = {
         urlMappingProdukJalanLantaiFromSub2Sub1,
         urlMappingProdukJalanLantaiFromSub1MoneyMaster,
         urlMappingProdukPondasiStrukturFromSub2Sub1,
-        urlMappingProdukPondasiFromSub1MoneyMaster,
-        urlMappingProdukPondasiFromMoneyMasterMoneyMaster1,
-        urlMappingTiangPancangFromMoneyMaster1MoneyPage,
+        urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster,
+        urlMappingTiangPancangFromMoneyMasterToMoneyPage,
+        
         urlMappingProdukJembatanFlyoverFromSub2Sub1,
         urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster,
         urlMappingJualJembatanGirderFromMoneyMasterToMoneyPage,
@@ -593,20 +597,7 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-
-    if (urlMappingProdukPondasiFromSub1MoneyMaster[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukPondasiFromSub1MoneyMaster,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html' },
-                { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-
+    
     if (urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
             urlMappingPerbandinganProdukJembatanFromSub1ToMoneyMaster,
@@ -675,16 +666,14 @@ function initProdukKonsPillar() {
         );
     }
 
-    if (urlMappingProdukPondasiFromMoneyMasterMoneyMaster1[cleanUrlProdukKons]) {
+    if (urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukPondasiFromMoneyMasterMoneyMaster1,
+            urlMappingPerbandinganProdukPondasiFromSub1ToMoneyMaster,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html' },
-                { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' },
-                // ✅ FIX: hapus tanda kutip nyasar
-                { name: 'Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/produk-pondasi.html' }
+                { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -732,16 +721,14 @@ function initProdukKonsPillar() {
     }
    
    
-    if (urlMappingTiangPancangFromMoneyMaster1MoneyPage[cleanUrlProdukKons]) {
+    if (urlMappingTiangPancangFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingTiangPancangFromMoneyMaster1MoneyPage,
+            urlMappingTiangPancangFromMoneyMasterToMoneyPage,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html' },
                 { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' },
-                // ✅ FIX: hapus tanda kutip nyasar
-                { name: 'Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/produk-pondasi.html' },
                 { name: 'Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/tiang-pancang.html' }
             ],
             'PRODUK_KONSTRUKSI'
