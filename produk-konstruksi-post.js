@@ -105,6 +105,7 @@ const urlMappingProdukBetonRinganPrecastPost = {
 };
 */
 
+/*
 // ============================================================
 // 📁 PRODUK TIANG PANCANG BETON
 // Parent: Produk Pondasi Struktur (/p/produk-pondasi-struktur.html)
@@ -129,6 +130,41 @@ const urlMappingProdukTiangPancangBeton = {
     "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-diameter-30-cm.html": "Tiang Pancang Beton Diameter 30 Cm",
     "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-pondasi-rumah.html": "Tiang Pancang Beton Pondasi Rumah",
      "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton-per-batang.html": "Harga Tiang Pancang Beton Per Batang"
+};
+*/
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: tiang-pancang (Money-Master)
+// ➔ CHILD: Variant (Spesifikasi, Aplikasi, & Intent Komersial)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingTiangPancangFromMoneyMasterToVariant = {
+  // Intent Komersial & Sumber
+  "https://www.betonjayareadymix.com/2022/02/jual-tiang-pancang-beton.html": "Jual Tiang Pancang Beton",
+  "https://www.betonjayareadymix.com/2022/02/pabrik-tiang-pancang-beton.html": "Pabrik Tiang Pancang Beton",
+  
+  // Metode & Kondisi
+  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-cor.html": "Tiang Pancang Beton Cor",
+  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-ready-mix.html": "Tiang Pancang Beton Ready Mix",
+  
+  // Spesifikasi & Aplikasi
+  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-diameter-30-cm.html": "Tiang Pancang Beton Diameter 30 cm",
+  "https://www.betonjayareadymix.com/2022/02/tiang-pancang-beton-pondasi-rumah.html": "Tiang Pancang Beton Pondasi Rumah",
+  
+  // Satuan Harga (Dikoreksi dari money-child)
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-beton-per-batang.html": "Harga Tiang Pancang Beton per Batang"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: tiang-pancang (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal per Kota)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingTiangPancangFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-jakarta.html": "Harga Tiang Pancang Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-bogor.html": "Harga Tiang Pancang Bogor",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-depok.html": "Harga Tiang Pancang Depok",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-tangerang.html": "Harga Tiang Pancang Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-bekasi.html": "Harga Tiang Pancang Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-karawang.html": "Harga Tiang Pancang Karawang",
+  "https://www.betonjayareadymix.com/2022/02/harga-tiang-pancang-surabaya.html": "Harga Tiang Pancang Surabaya"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jual-alat-berat (Money-Master)
@@ -686,7 +722,9 @@ const urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant = {
 
     var ALL_MAPPINGS = [
         urlMappingProdukBetonPrecastPost,
-        urlMappingProdukTiangPancangBeton,
+        urlMappingTiangPancangFromMoneyMasterToVariant,
+        urlMappingTiangPancangFromMoneyMasterToMoneyChild,
+        
         urlMappingJualAlatBeratFromMoneyMasterToMoneyChild,
         urlMappingJualAlatBeratFromMoneyMasterToVariant,
         urlMappingJualAlatBeratFromMoneyMasterToMoneyPage,
@@ -772,14 +810,30 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 4] PRODUK TIANG PANCANG BETON
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukTiangPancangBeton[cleanUrlProdukKons]) {
+    if (urlMappingTiangPancangFromMoneyMasterToVariant[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukTiangPancangBeton,
+            urlMappingTiangPancangFromMoneyMasterToVariant,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Produk Pondasi dan Struktur', url: 'https://www.betonjayareadymix.com/p/produk-pondasi-struktur.html' },
-                { name: 'Produk Tiang Pancang Beton', url: 'https://www.betonjayareadymix.com/p/produk-tiang-pancang-beton.html' }
+                { name: 'Daftar Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html' },
+                { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' },
+                { name: 'Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/tiang-pancang.html' }
+
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingTiangPancangFromMoneyMasterToMoneyChild[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingTiangPancangFromMoneyMasterToMoneyChild,
+            cleanUrlProdukKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-pondasi.html' },
+                { name: 'Perbandingan Produk Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-pondasi.html' },
+                { name: 'Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/tiang-pancang.html' }
+
             ],
             'PRODUK_KONSTRUKSI'
         );
