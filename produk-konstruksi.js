@@ -69,9 +69,22 @@ const urlMappingProdukCustomKhususFromSub2Sub1 = {
 // ============================================================
 // [SUB2] - PRODUK ALAT KONSTRUKSI
 // ============================================================
+/*
 const urlMappingProdukAlatKonstruksiFromSub1MoneyMaster = {
     "https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html": "Produk Alat Konstruksi"
 };
+*/
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: perbandingan-produk-alat-konstruksi (Sub-Pillar Tipe 1)
+// ➔ CHILD: Money-Master (3 Kategori Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPerbandinganProdukAlatKonstruksiFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/jual-alat-berat.html": "Jual Alat Berat",
+  "https://www.betonjayareadymix.com/p/jual-alat-konstruksi-ringan.html": "Jual Alat Konstruksi Ringan",
+  "https://www.betonjayareadymix.com/p/jual-alat-konstruksi.html": "Jual Alat Konstruksi"
+};
+/*
 const urlMappingProdukAlatKonstruksiFromMoneyMasterMoneyMaster1 = {
     "https://www.betonjayareadymix.com/p/jual-alat-konstruksi.html": "Jual Alat Konstruksi"
 };
@@ -79,9 +92,12 @@ const urlMappingProdukAlatKonstruksiFromMoneyMaster1MoneyMaster2 = {
     "https://www.betonjayareadymix.com/p/jual-alat-ringan.html": "Jual Alat Ringan",
     "https://www.betonjayareadymix.com/p/jual-alat-berat.html": "Jual Alat Berat"
 };
+*/
+/*
 const urlMappingJualAlatBeratFromMoneyMaster2MoneyPage = {
     "https://www.betonjayareadymix.com/p/jual-alat-berat-tambang.html": "Jual Alat Berat Tambang"
 };
+*/
 
 // ============================================================
 // [SUB2] - PRODUK BETON PRECAST
@@ -266,10 +282,7 @@ const urlMappingProdukCustom = {
         urlMappingProdukBetonPrecastFromSub2Sub1,
         urlMappingProdukBetonPrecastFromSub1MoneyMaster,
         urlMappingProdukAlatKonstruksiFromSub2Sub1,
-        urlMappingProdukAlatKonstruksiFromSub1MoneyMaster,
-        urlMappingProdukAlatKonstruksiFromMoneyMasterMoneyMaster1,
-        urlMappingProdukAlatKonstruksiFromMoneyMaster1MoneyMaster2,
-        urlMappingJualAlatBeratFromMoneyMaster2MoneyPage,
+        urlMappingPerbandinganProdukAlatKonstruksiFromSub1ToMoneyMaster,
         urlMappingProdukPembatasFromSub2Sub1,
         urlMappingPerbandinganProdukPembatasFromSub1ToMoneyMaster,
         urlMappingPagarPanelFromMMtoMP,
@@ -502,23 +515,7 @@ function initProdukKonsPillar() {
             'PRODUK_KONSTRUKSI'
         );
     }
-
-    // ───────────────────────────────────────────────────────
-    // [BLOK 3] SUB2 — HALAMAN KATEGORI (4 level)
-    // ───────────────────────────────────────────────────────
-    if (urlMappingProdukAlatKonstruksiFromSub1MoneyMaster[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukAlatKonstruksiFromSub1MoneyMaster,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
-                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-
+ 
     if (urlMappingProdukBetonPrecastFromSub1MoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
             urlMappingProdukBetonPrecastFromSub1MoneyMaster,
@@ -652,30 +649,14 @@ function initProdukKonsPillar() {
     // ───────────────────────────────────────────────────────
     // [BLOK 4] MONEY_MASTER — HALAMAN PRODUK (5 level)
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukAlatKonstruksiFromMoneyMasterMoneyMaster1[cleanUrlProdukKons]) {
+    if (urlMappingPerbandinganProdukAlatKonstruksiFromSub1ToMoneyMaster[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukAlatKonstruksiFromMoneyMasterMoneyMaster1,
+            urlMappingPerbandinganProdukAlatKonstruksiFromSub1ToMoneyMaster,
             cleanUrlProdukKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
-                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-
-    if (urlMappingProdukAlatKonstruksiFromMoneyMaster1MoneyMaster2[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingProdukAlatKonstruksiFromMoneyMaster1MoneyMaster2,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
-                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' },
-                { name: 'Jual Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/jual-alat-konstruksi.html' }
+                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -750,25 +731,7 @@ function initProdukKonsPillar() {
         );
     }
    
-    // ───────────────────────────────────────────────────────
-    // [BLOK 5] MONEY_PAGE — HALAMAN SPESIFIK (6 level)
-    // ───────────────────────────────────────────────────────
-    if (urlMappingJualAlatBeratFromMoneyMaster2MoneyPage[cleanUrlProdukKons]) {
-        generateBreadcrumbShared(
-            urlMappingJualAlatBeratFromMoneyMaster2MoneyPage,
-            cleanUrlProdukKons,
-            [
-                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
-                { name: 'Daftar Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/daftar-produk-alat-konstruksi.html' },
-                { name: 'Perbandingan Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-alat-konstruksi.html' },
-                { name: 'Produk Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-alat-konstruksi.html' },
-                { name: 'Jual Alat Konstruksi', url: 'https://www.betonjayareadymix.com/p/jual-alat-konstruksi.html' },
-                { name: 'Jual Alat Berat', url: 'https://www.betonjayareadymix.com/p/jual-alat-berat.html' }
-            ],
-            'PRODUK_KONSTRUKSI'
-        );
-    }
-    
+   
     if (urlMappingTiangPancangFromMoneyMaster1MoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
             urlMappingTiangPancangFromMoneyMaster1MoneyPage,
