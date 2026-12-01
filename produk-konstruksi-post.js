@@ -8,7 +8,7 @@ console.log('[produk-konstruksi-post] 📄 File loaded, waiting for DOM...');
 // ═══════════════════════════════════════════════════════════
 // [BAGIAN 1] DEFINISI SEMUA MAPPING
 // ═══════════════════════════════════════════════════════════
-
+/*
 // ============================================================
 // 📁 PRODUK BETON PRECAST
 // Parent: Beton Precast (/p/beton-precast.html)
@@ -48,7 +48,60 @@ const urlMappingProdukBetonPrecastPost = {
     // [SUB1]
     "https://www.betonjayareadymix.com/2022/01/standar-pabrik-precast.html": "Standar Pabrik Precast"
 };
+*/
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-precast (Money-Master)
+// ➔ CHILD: Money-Page (Pricing Hub Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonPrecastFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2021/09/harga-beton-precast.html": "Harga Beton Precast"
+};
 
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-precast (Money-Master)
+// ➔ CHILD: Variant (Tipe, Merek, Aplikasi, & Harga Spesifik)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonPrecastFromMoneyMasterToVariant = {
+  // ── Harga & Intent Komersial ──
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast.html": "Jual Beton Precast",
+  "https://www.betonjayareadymix.com/2021/09/harga-beton-precast-jembatan.html": "Harga Beton Precast Jembatan",
+  "https://www.betonjayareadymix.com/2021/09/harga-beton-precast-lantai.html": "Harga Beton Precast Lantai",
+  "https://www.betonjayareadymix.com/2021/09/harga-beton-precast-dinding.html": "Harga Beton Precast Dinding",
+  
+  // ── Tipe Produk & Merek ──
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-hcs.html": "Beton Precast HCS",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-ruspin.html": "Beton Precast Ruspin",
+  "https://www.betonjayareadymix.com/2021/04/wika-beton-precast.html": "Wika Beton Precast",
+  "https://www.betonjayareadymix.com/2021/04/merak-jaya-beton-precast.html": "Merak Jaya Beton Precast",
+  "https://www.betonjayareadymix.com/2022/01/scg-pipe-and-precast.html": "SCG Pipe and Precast", // ✅ DIKOREKSI DARI SV
+  
+  // ── Aplikasi & Spesifikasi ──
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-untuk-jalan.html": "Beton Precast Untuk Jalan",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-untuk-lantai.html": "Beton Precast Untuk Lantai",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-untuk-rumah.html": "Beton Precast Untuk Rumah",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-untuk-saluran-irigasi.html": "Beton Precast Untuk Saluran Irigasi", // ✅ DIKOREKSI DARI SV
+  "https://www.betonjayareadymix.com/2022/01/standar-pabrik-precast.html": "Standar Pabrik Precast",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-indonesia.html": "Beton Precast Indonesia"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-precast (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal per Kota)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonPrecastFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-jakarta.html": "Jual Beton Precast Jakarta",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-malang.html": "Jual Beton Precast Malang",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-tangerang.html": "Jual Beton Precast Tangerang",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-depok.html": "Jual Beton Precast Depok",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-bandung.html": "Jual Beton Precast Bandung",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-bogor.html": "Jual Beton Precast Bogor",
+  "https://www.betonjayareadymix.com/2021/09/jual-beton-precast-solo.html": "Jual Beton Precast Solo",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-jogja.html": "Beton Precast Jogja",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-depok.html": "Beton Precast Depok",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-bogor.html": "Beton Precast Bogor",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-bekasi.html": "Beton Precast Bekasi",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-subang.html": "Beton Precast Subang",
+  "https://www.betonjayareadymix.com/2021/04/beton-precast-bandung.html": "Beton Precast Bandung"
+};
 // ============================================================
 // 📁 PRODUK PANEL BETON PRECAST
 // Parent: Panel Beton Precast (/p/panel-beton-precast.html)
@@ -721,7 +774,10 @@ const urlMappingProdukJembatanFlyoverFromMoneyMasterToSubVariant = {
     console.log('[produk-konstruksi-post] 🔍 Check URL: ' + cleanUrl);
 
     var ALL_MAPPINGS = [
-        urlMappingProdukBetonPrecastPost,
+        urlMappingBetonPrecastFromMoneyMasterToMoneyPage,
+        urlMappingBetonPrecastFromMoneyMasterToVariant,
+        urlMappingBetonPrecastFromMoneyMasterToMoneyChild,
+        
         urlMappingTiangPancangFromMoneyMasterToVariant,
         urlMappingTiangPancangFromMoneyMasterToMoneyChild,
         
@@ -793,9 +849,35 @@ function initProdukKonsPost() {
     // ───────────────────────────────────────────────────────
     // [BLOK 1] PRODUK BETON PRECAST
     // ───────────────────────────────────────────────────────
-    if (urlMappingProdukBetonPrecastPost[cleanUrlProdukKons]) {
+    if (urlMappingBetonPrecastFromMoneyMasterToMoneyPage[cleanUrlProdukKons]) {
         generateBreadcrumbShared(
-            urlMappingProdukBetonPrecastPost,
+            urlMappingBetonPrecastFromMoneyMasterToMoneyPage,
+            cleanUrlProdukKons,
+            [
+               { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Beton Precast', url: 'https://www.betonjayareadymix.com/p/daftar-beton-precast.html' },
+                { name: 'Perbandingan Beton Precast', url: 'https://www.betonjayareadymix.com/p/perbandingan-beton-precast.html' },
+                { name: 'Beton Precast', url: 'https://www.betonjayareadymix.com/p/beton-precast.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingBetonPrecastFromMoneyMasterToVariant[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingBetonPrecastFromMoneyMasterToVariant,
+            cleanUrlProdukKons,
+            [
+               { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Beton Precast', url: 'https://www.betonjayareadymix.com/p/daftar-beton-precast.html' },
+                { name: 'Perbandingan Beton Precast', url: 'https://www.betonjayareadymix.com/p/perbandingan-beton-precast.html' },
+                { name: 'Beton Precast', url: 'https://www.betonjayareadymix.com/p/beton-precast.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingBetonPrecastFromMoneyMasterToMoneyChild[cleanUrlProdukKons]) {
+        generateBreadcrumbShared(
+            urlMappingBetonPrecastFromMoneyMasterToMoneyChild,
             cleanUrlProdukKons,
             [
                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
