@@ -822,7 +822,7 @@ function initProdukSaluranPost() {
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Box Culvert', url: 'https://www.betonjayareadymix.com/p/box-culvert.html' },
-                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html"}
+                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html'}
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -836,7 +836,7 @@ function initProdukSaluranPost() {
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Box Culvert', url: 'https://www.betonjayareadymix.com/p/box-culvert.html' },
-                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html"}
+                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html'}
             ],
             'PRODUK_KONSTRUKSI'
         );
