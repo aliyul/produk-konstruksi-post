@@ -60,6 +60,13 @@ const urlMappingBuisBetonFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/03/buis-beton-kotak.html": "Buis Beton Kotak",
   "https://www.betonjayareadymix.com/2021/03/buis-beton-bertulang.html": "Buis Beton Bertulang",
   
+  // Variant Ukuran (dikoreksi dari Sub-Pillar)
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-80-cm.html": "Ukuran Buis Beton Diameter 80 cm",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-100-cm.html": "Ukuran Buis Beton Diameter 100 cm",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-untuk-sumur.html": "Ukuran Buis Beton untuk Sumur",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-saluran-air.html": "Ukuran Buis Beton Saluran Air"
+};
+const urlMappingHargaBuisBetonFromMoneyPageToVariant = {
   // Variant Harga Spesifik
   "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-diameter-30-cm.html": "Harga Buis Beton Diameter 30 cm",
   "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-diameter-40-cm.html": "Harga Buis Beton Diameter 40 cm",
@@ -72,15 +79,9 @@ const urlMappingBuisBetonFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-dusaspun.html": "Harga Buis Beton Dusaspun",
   "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-saluran-air.html": "Harga Buis Beton Saluran Air",
   "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-setengah-lingkaran.html": "Harga Buis Beton Setengah Lingkaran",
-  "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tanpa-tulangan.html": "Harga Buis Beton Tanpa Tulangan",
+  "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tanpa-tulangan.html": "Harga Buis Beton Tanpa Tulangan"
   
-  // Variant Ukuran (dikoreksi dari Sub-Pillar)
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-80-cm.html": "Ukuran Buis Beton Diameter 80 cm",
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-100-cm.html": "Ukuran Buis Beton Diameter 100 cm",
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-untuk-sumur.html": "Ukuran Buis Beton untuk Sumur",
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-saluran-air.html": "Ukuran Buis Beton Saluran Air"
 };
-
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: pipa-beton (Money-Page)
 // ➔ CHILD: Variant
@@ -498,7 +499,8 @@ const urlMappingUditch = {
         urlMappingPipaBeton,
         urlMappingBuisBetonFromMoneyMasterToMoneyPage,
         urlMappingBuisBetonFromMoneyMasterToVariant,  
-        urlMappingBuis,
+        urlMappingHargaBuisBetonFromMoneyPageToVariant,
+      
         urlMappingBoxCulvertFromMoneyMasterToMoneyPage,
         urlMappingBoxCulvertFromMoneyMasterToVariant,
         urlMappingBoxCulvert,
@@ -693,15 +695,16 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingBuis[cleanUrlProdukSaluranKons]) {
+    if (urlMappingHargaBuisBetonFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingBuis,
+            urlMappingHargaBuisBetonFromMoneyPageToVariant,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
-                { name: 'Buis Beton', url: 'https://www.betonjayareadymix.com/p/buis-beton.html' }
+                { name: 'Buis Beton', url: 'https://www.betonjayareadymix.com/p/buis-beton.html' },
+                { name: 'Harga Buis Beton', url: 'https://www.betonjayareadymix.com/2021/03/harga-buis-beton.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
