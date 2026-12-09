@@ -110,6 +110,37 @@ const urlMappingSaluranBetonFromMoneyMasterToVariant = {
 // ➔ CHILD: Variant (Ukuran, Merek, & Aplikasi)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingBoxCulvertFromMoneyMasterToVariant = {
+   // ─── INFORMASI & ANALISA ───
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-indonesia.html": "Box Culvert Indonesia",
+  "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-box-culvert.html": "Analisa Pemasangan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/arti-box-culvert.html": "Arti Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/kekuatan-box-culvert.html": "Kekuatan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/kekurangan-box-culvert.html": "Kekurangan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-sni.html": "Box Culvert SNI",
+
+  // ─── APLIKASI & FUNGSI ───
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-umum.html": "Box Culvert Jalan Umum",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-irigasi.html": "Box Culvert Irigasi",
+  "https://www.betonjayareadymix.com/2021/04/u-drain-box-culvert.html": "U Drain Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-jembatan.html": "Box Culvert Jembatan",
+  "https://www.betonjayareadymix.com/2021/04/gorong-gorong-box-culvert.html": "Gorong Gorong Box Culvert",
+
+  // ─── SPESIFIKASI UKURAN (TANPA KATA HARGA) ───
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-dusaspun.html": "Ukuran Box Culvert Dusaspun",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-calvary.html": "Ukuran Box Culvert Calvary",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-100x100x100.html": "Ukuran Box Culvert 100x100x100",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-100x100.html": "Ukuran Box Culvert 100x100",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-60x60.html": "Ukuran Box Culvert 60x60",
+  
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-1500x1500.html": "Box Culvert 1500x1500",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-600-x-600.html": "Box Culvert 600x600",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-300x300.html": "Box Culvert 300x300",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-200x200.html": "Box Culvert 200x200",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-50x50.html": "Box Culvert 50x50",
+
+  // ─── INTENT KOMERSIAL UMUM (TANPA LOKASI) ───
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert.html": "Jual Box Culvert",
+  
   // Ukuran
   "https://www.betonjayareadymix.com/2021/04/box-culvert-80x80.html": "Box Culvert 80x80",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-600-x-600.html": "Box Culvert 600 x 600",
@@ -364,40 +395,17 @@ const urlMappingHargaBuisBetonFromMoneyPageToChild = {
 // Parent: Box Culvert Beton Precast (/p/box-culvert-beton-precast.html)
 // ============================================================
 const urlMappingBoxCulvertFromMoneyMasterToChild = {
-    /*
-    // [MONEY_MASTER]
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html": "Harga Box Culvert Beton Precast",
-    // [MONEY_CHILD] - ukuran
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-80x80.html": "Box Culvert 80x80",
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-600-x-600.html": "Box Culvert 600 x 600",
-    
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-40x40.html": "Harga Box Culvert 40x40",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-50x50.html": "Harga Box Culvert 50x50",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-60x60.html": "Harga Box Culvert 60x60",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-80x80x100.html": "Harga Box Culvert 80x80x100",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-100x100x100.html": "Harga Box Culvert 100x100x100",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-150x150.html": "Harga Box Culvert 150x150",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-200x200.html": "Harga Box Culvert 200x200",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-300x300.html": "Harga Box Culvert 300x300",
-    */
-    // [MONEY_CHILD] - lokasi
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-malang.html": "Box Culvert Malang"
-    /*
-    // [SUB2]
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-adalah.html": "Box Culvert Adalah",
-    "https://www.betonjayareadymix.com/2021/04/kegunaan-box-culvert.html": "Kegunaan Box Culvert",
-    "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert",
-    "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-precast.html": "Ukuran Box Culvert Precast",
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-dusaspun.html": "Box Culvert Dusaspun",
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-wika-beton.html": "Box Culvert Wika Beton",
 
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-wika-beton.html": "Harga Box Culvert Wika Beton",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-calvary.html": "Harga Box Culvert Calvary",
-    
-    // [SUB1]
-    "https://www.betonjayareadymix.com/2021/04/saluran-box-culvert.html": "Saluran Box Culvert",
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-tol.html": "Box Culvert Jalan Tol"
-    */
+    // [MONEY_CHILD] - lokasi
+   // ─── LOKASI (JUAL & HARGA LOKAL) ───
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-surabaya.html": "Jual Box Culvert Surabaya",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-balikpapan.html": "Jual Box Culvert Balikpapan",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-semarang.html": "Jual Box Culvert Semarang",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-jakarta.html": "Jual Box Culvert Jakarta",
+  
+  // Catatan: URL "harga-box-culvert-purwakarta" mengandung lokasi. 
+    "https://www.betonjayareadymix.com/2021/04/box-culvert-malang.html": "Box Culvert Malang"
+  
 };
 const urlMappingHargaBoxCulvertFromMoneyPageToChild = {
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-jakarta.html": "Harga Box Culvert Jakarta",
@@ -409,6 +417,7 @@ const urlMappingHargaBoxCulvertFromMoneyPageToChild = {
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-surabaya.html": "Harga Box Culvert Surabaya",
 
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-majalengka.html": "Harga Box Culvert Majalengka",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-purwakarta.html": "Harga Box Culvert Purwakarta",
     
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bali.html": "Harga Box Culvert Bali"
 };
