@@ -156,6 +156,17 @@ const urlMappingBoxCulvertFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert"
 };
 const urlMappingHargaBoxCulvertFromMoneyPageToVariant = {
+  // ─── HARGA PER SPESIFIKASI UKURAN ───
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-80x80x120.html": "Harga Box Culvert 80x80x120",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-100-x-100.html": "Harga Box Culvert 100x100",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-100x100x120.html": "Harga Box Culvert 100x100x120",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-1200-x-1200.html": "Harga Box Culvert 1200x1200",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-1500x1500.html": "Harga Box Culvert 1500x1500",
+
+  // ─── HARGA PER BRAND / MANUFAKTUR ───
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-wika-beton.html": "Harga Box Culvert Wika Beton",
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-dusaspun.html": "Harga Box Culvert Dusaspun",
+  
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-40x40.html": "Harga Box Culvert 40x40",
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-50x50.html": "Harga Box Culvert 50x50",
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-60x60.html": "Harga Box Culvert 60x60",
