@@ -14,7 +14,7 @@ const urlMappingBoxCulvertFromMoneyMasterToMoneyPage = {
 };
 
 const urlMappingUDitchFromMoneyMasterToMoneyPage = {
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch.html": "Harga U-Ditch" // Pricing Hub
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch.html": "Harga U Ditch" // Pricing Hub
 };
 
 const urlMappingGorongGorongFromMoneyMasterToMoneyPage = {
@@ -113,6 +113,18 @@ const urlMappingBoxCulvertFromMoneyMasterToVariant = {
   // Ukuran
   "https://www.betonjayareadymix.com/2021/04/box-culvert-80x80.html": "Box Culvert 80x80",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-600-x-600.html": "Box Culvert 600 x 600",
+    // Merek
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-dusaspun.html": "Box Culvert Dusaspun",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-wika-beton.html": "Box Culvert Wika Beton",
+  
+  // Aplikasi
+  "https://www.betonjayareadymix.com/2021/04/kegunaan-box-culvert.html": "Kegunaan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/saluran-box-culvert.html": "Saluran Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-tol.html": "Box Culvert Jalan Tol",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-precast.html": "Ukuran Box Culvert Precast",
+  "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert"
+};
+const urlMappingHargaBoxCulvertFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-40x40.html": "Harga Box Culvert 40x40",
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-50x50.html": "Harga Box Culvert 50x50",
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-60x60.html": "Harga Box Culvert 60x60",
@@ -123,19 +135,9 @@ const urlMappingBoxCulvertFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-300x300.html": "Harga Box Culvert 300x300",
   
   // Merek
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-dusaspun.html": "Box Culvert Dusaspun",
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-wika-beton.html": "Box Culvert Wika Beton",
   "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-wika-beton.html": "Harga Box Culvert Wika Beton",
-  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-calvary.html": "Harga Box Culvert Calvary",
-  
-  // Aplikasi
-  "https://www.betonjayareadymix.com/2021/04/kegunaan-box-culvert.html": "Kegunaan Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/saluran-box-culvert.html": "Saluran Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-tol.html": "Box Culvert Jalan Tol",
-  "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-precast.html": "Ukuran Box Culvert Precast",
-  "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert"
+  "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-calvary.html": "Harga Box Culvert Calvary"
 };
-
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: u-ditch (Money-Master)
 // ➔ CHILD: Variant (Ukuran, Merek, & Biaya)
@@ -147,31 +149,33 @@ const urlMappingUDitchFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/u-ditch-70x70.html": "U-Ditch 70x70",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-80x80.html": "U-Ditch 80x80",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-90x90.html": "U-Ditch 90x90",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-40.html": "Harga U-Ditch 40x40",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-60.html": "Harga U-Ditch 40x60",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-k350.html": "Harga U-Ditch K350",
   
   // Merek
   "https://www.betonjayareadymix.com/2021/04/u-ditch-precast.html": "U-Ditch Precast",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-dusaspun.html": "U-Ditch Dusaspun",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-scg.html": "U-Ditch SCG",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-wika-beton.html": "U-Ditch Wika Beton",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-dusaspun.html": "Harga U-Ditch Dusaspun",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-duracon.html": "Harga U-Ditch Duracon",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-precon.html": "Harga U-Ditch Precon",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-asiacon.html": "Harga U-Ditch Asiacon",
   
   // Informasi & Biaya
   "https://www.betonjayareadymix.com/2021/04/fungsi-u-ditch.html": "Fungsi U-Ditch",
   "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-u-ditch.html": "Analisa Pemasangan U-Ditch",
   "https://www.betonjayareadymix.com/2021/04/saluran-u-ditch-jalan.html": "Saluran U-Ditch Jalan",
-  "https://www.betonjayareadymix.com/2021/04/harga-cover-tutup-u-ditch.html": "Harga Cover Tutup U-Ditch",
   "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U-Ditch",
   "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U-Ditch",
   "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U-Ditch Beton",
   "https://www.betonjayareadymix.com/2021/04/ukuran-cover-u-ditch.html": "Ukuran Cover U-Ditch"
 };
+const urlMappingHargaUDitchFromMoneyPageToVariant = {
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-40.html": "Harga U-Ditch 40x40",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-60.html": "Harga U-Ditch 40x60",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-k350.html": "Harga U-Ditch K350",
+   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-dusaspun.html": "Harga U-Ditch Dusaspun",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-duracon.html": "Harga U-Ditch Duracon",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-precon.html": "Harga U-Ditch Precon",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-asiacon.html": "Harga U-Ditch Asiacon",
+  "https://www.betonjayareadymix.com/2021/04/harga-cover-tutup-u-ditch.html": "Harga Cover Tutup U-Ditch"
 
+};
 // ═══════════════════════════════════════════════════════════
 // [BAGIAN 1] DEFINISI SEMUA MAPPING
 // ═══════════════════════════════════════════════════════════
@@ -223,20 +227,11 @@ const urlMappingSaluranBeton = {
 // 📁 PIPA BETON
 // Parent: Pipa Beton (/p/pipa-beton.html)
 // ============================================================
-const urlMappingPipaBeton = {
+const urlMappingPipaBetonFromMoneyMasterToChild = {
     // [MONEY_MASTER]
   //  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
    // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast",
-    // [MONEY_CHILD] - lokasi
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-jakarta.html": "Harga Pipa Beton Jakarta",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bogor.html": "Harga Pipa Beton Bogor",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-depok.html": "Harga Pipa Beton Depok",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-tangerang.html": "Harga Pipa Beton Tangerang",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bekasi.html": "Harga Pipa Beton Bekasi",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-karawang.html": "Harga Pipa Beton Karawang",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bandung.html": "Harga Pipa Beton Bandung",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-purwakarta.html": "Harga Pipa Beton Purwakarta",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-surabaya.html": "Harga Pipa Beton Surabaya",
+
     // [MONEY_CHILD] - brand SCG
    // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
     "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-jakarta.html": "Pipa Beton SCG Jakarta",
@@ -264,12 +259,23 @@ const urlMappingPipaBeton = {
     "https://www.betonjayareadymix.com/2022/02/pipa-beton-bekasi.html": "Pipa Beton Bekasi",
     "https://www.betonjayareadymix.com/2022/02/pipa-beton-karawang.html": "Pipa Beton Karawang"
 };
-
+const urlMappingHargaPipaBetonFromMoneyPageToChild = {
+    // [MONEY_CHILD] - lokasi
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-jakarta.html": "Harga Pipa Beton Jakarta",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bogor.html": "Harga Pipa Beton Bogor",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-depok.html": "Harga Pipa Beton Depok",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-tangerang.html": "Harga Pipa Beton Tangerang",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bekasi.html": "Harga Pipa Beton Bekasi",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-karawang.html": "Harga Pipa Beton Karawang",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bandung.html": "Harga Pipa Beton Bandung",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-purwakarta.html": "Harga Pipa Beton Purwakarta",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-surabaya.html": "Harga Pipa Beton Surabaya"
+}
 // ============================================================
 // 📁 BUIS BETON
 // Parent: Buis Beton Precast (/p/buis-beton-precast.html)
 // ============================================================
-const urlMappingBuis = {
+const urlMappingBuisBetonFromMoneyMasterToChild = {
     // [MONEY_MASTER]
     /*
     "https://www.betonjayareadymix.com/2021/03/jual-buis-beton-terdekat.html": "Jual Buis Beton Terdekat",
@@ -296,18 +302,6 @@ const urlMappingBuis = {
     "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tanpa-tulangan.html": "Harga Buis Beton Tanpa Tulangan",
     */
     // [MONEY_CHILD] - lokasi
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-jakarta.html": "Harga Buis Beton Jakarta",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bogor.html": "Harga Buis Beton Bogor",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-depok.html": "Harga Buis Beton Depok",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tangerang.html": "Harga Buis Beton Tangerang",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bekasi.html": "Harga Buis Beton Bekasi",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bandung.html": "Harga Buis Beton Bandung",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-karawang.html": "Harga Buis Beton Karawang",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-surabaya.html": "Harga Buis Beton Surabaya",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-semarang.html": "Harga Buis Beton Semarang",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tasikmalaya.html": "Harga Buis Beton Tasikmalaya",
-    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-cirebon.html": "Harga Buis Beton Cirebon",
-    
     "https://www.betonjayareadymix.com/2021/03/buis-beton-jakarta.html": "Buis Beton Jakarta",
     "https://www.betonjayareadymix.com/2021/03/buis-beton-bogor.html": "Buis Beton Bogor",
     "https://www.betonjayareadymix.com/2021/03/buis-beton-depok.html": "Buis Beton Depok",
@@ -350,12 +344,26 @@ const urlMappingBuis = {
     "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-termurah.html": "Harga Buis Beton Termurah"
     */
 };
+const urlMappingHargaBuisBetonFromMoneyPageToChild = {
+    // [MONEY_CHILD] - lokasi
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-jakarta.html": "Harga Buis Beton Jakarta",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bogor.html": "Harga Buis Beton Bogor",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-depok.html": "Harga Buis Beton Depok",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tangerang.html": "Harga Buis Beton Tangerang",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bekasi.html": "Harga Buis Beton Bekasi",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-bandung.html": "Harga Buis Beton Bandung",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-karawang.html": "Harga Buis Beton Karawang",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-surabaya.html": "Harga Buis Beton Surabaya",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-semarang.html": "Harga Buis Beton Semarang",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-tasikmalaya.html": "Harga Buis Beton Tasikmalaya",
+    "https://www.betonjayareadymix.com/2021/03/harga-buis-beton-cirebon.html": "Harga Buis Beton Cirebon"
+};
 
 // ============================================================
 // 📁 BOX CULVERT
 // Parent: Box Culvert Beton Precast (/p/box-culvert-beton-precast.html)
 // ============================================================
-const urlMappingBoxCulvert = {
+const urlMappingBoxCulvertFromMoneyMasterToChild = {
     /*
     // [MONEY_MASTER]
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html": "Harga Box Culvert Beton Precast",
@@ -373,19 +381,7 @@ const urlMappingBoxCulvert = {
     "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-300x300.html": "Harga Box Culvert 300x300",
     */
     // [MONEY_CHILD] - lokasi
-    "https://www.betonjayareadymix.com/2021/04/box-culvert-malang.html": "Box Culvert Malang",
-    
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-jakarta.html": "Harga Box Culvert Jakarta",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bogor.html": "Harga Box Culvert Bogor",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-depok.html": "Harga Box Culvert Depok",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-tangerang.html": "Harga Box Culvert Tangerang",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bekasi.html": "Harga Box Culvert Bekasi",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bandung.html": "Harga Box Culvert Bandung",
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-surabaya.html": "Harga Box Culvert Surabaya",
-
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-majalengka.html": "Harga Box Culvert Majalengka",
-    
-    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bali.html": "Harga Box Culvert Bali"
+    "https://www.betonjayareadymix.com/2021/04/box-culvert-malang.html": "Box Culvert Malang"
     /*
     // [SUB2]
     "https://www.betonjayareadymix.com/2021/04/box-culvert-adalah.html": "Box Culvert Adalah",
@@ -403,12 +399,24 @@ const urlMappingBoxCulvert = {
     "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-tol.html": "Box Culvert Jalan Tol"
     */
 };
+const urlMappingHargaBoxCulvertFromMoneyPageToChild = {
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-jakarta.html": "Harga Box Culvert Jakarta",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bogor.html": "Harga Box Culvert Bogor",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-depok.html": "Harga Box Culvert Depok",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-tangerang.html": "Harga Box Culvert Tangerang",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bekasi.html": "Harga Box Culvert Bekasi",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bandung.html": "Harga Box Culvert Bandung",
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-surabaya.html": "Harga Box Culvert Surabaya",
 
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-majalengka.html": "Harga Box Culvert Majalengka",
+    
+    "https://www.betonjayareadymix.com/2021/04/harga-box-culvert-bali.html": "Harga Box Culvert Bali"
+};
 // ============================================================
 // 📁 U DITCH
 // Parent: U Ditch Tutup Beton Precast (/p/u-ditch-tutup-beton-precast.html)
 // ============================================================
-const urlMappingUditch = {
+const urlMappingUDitchFromMoneyMasterToChild = {
     // [MONEY_MASTER]
    // "https://www.betonjayareadymix.com/2021/04/harga-u-ditch.html": "Harga U Ditch",
     //"https://www.betonjayareadymix.com/2021/04/u-ditch-murah.html": "U Ditch Murah",
@@ -426,20 +434,7 @@ const urlMappingUditch = {
     "https://www.betonjayareadymix.com/2021/04/u-ditch-mojokerto.html": "U Ditch Mojokerto",
     "https://www.betonjayareadymix.com/2021/04/u-ditch-cirebon.html": "U Ditch Cirebon",
     "https://www.betonjayareadymix.com/2021/04/u-ditch-sidoarjo.html": "U Ditch Sidoarjo",
-    "https://www.betonjayareadymix.com/2021/04/u-ditch-gresik.html": "U Ditch Gresik",
-
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-jakarta.html": "Harga U Ditch Jakarta",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bogor.html": "Harga U Ditch Bogor",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-depok.html": "Harga U Ditch Depok",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-tangerang.html": "Harga U Ditch Tangerang",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bekasi.html": "Harga U Ditch Bekasi",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bandung.html": "Harga U Ditch Bandung",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-karawang.html": "Harga U Ditch Karawang",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-surabaya.html": "Harga U Ditch Surabaya",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-mojokerto.html": "Harga U Ditch Mojokerto",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-cirebon.html": "Harga U Ditch Cirebon",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-sidoarjo.html": "Harga U Ditch Sidoarjo",
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-gresik.html": "Harga U Ditch Gresik"
+    "https://www.betonjayareadymix.com/2021/04/u-ditch-gresik.html": "U Ditch Gresik"
 
     /*
     // [SUB2]
@@ -478,7 +473,20 @@ const urlMappingUditch = {
     "https://www.betonjayareadymix.com/2021/04/saluran-u-ditch-jalan.html": "Saluran U Ditch Jalan"
     */
 };
-
+const urlMappingHargaUDitchFromMoneyPageToChild = {
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-jakarta.html": "Harga U Ditch Jakarta",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bogor.html": "Harga U Ditch Bogor",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-depok.html": "Harga U Ditch Depok",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-tangerang.html": "Harga U Ditch Tangerang",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bekasi.html": "Harga U Ditch Bekasi",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-bandung.html": "Harga U Ditch Bandung",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-karawang.html": "Harga U Ditch Karawang",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-surabaya.html": "Harga U Ditch Surabaya",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-mojokerto.html": "Harga U Ditch Mojokerto",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-cirebon.html": "Harga U Ditch Cirebon",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-sidoarjo.html": "Harga U Ditch Sidoarjo",
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-gresik.html": "Harga U Ditch Gresik"
+};
 // ═══════════════════════════════════════════════════════════
 // [BAGIAN 2] EARLY EXIT — PENDEKATAN C
 // ═══════════════════════════════════════════════════════════
@@ -496,17 +504,28 @@ const urlMappingUditch = {
         urlMappingSaluranBeton,
         urlMappingPipaBetonFromMoneyMasterToMoneyPage,
         urlMappingPipaBetonFromMoneyMasterToVariant,
-        urlMappingPipaBeton,
+        urlMappingPipaBetonFromMoneyMasterToChild,
+       urlMappingHargaPipaBetonFromMoneyPageToChild,
+      
         urlMappingBuisBetonFromMoneyMasterToMoneyPage,
+         urlMappingBuisBetonFromMoneyMasterToChild,
         urlMappingBuisBetonFromMoneyMasterToVariant,  
         urlMappingHargaBuisBetonFromMoneyPageToVariant,
+        urlMappingHargaBuisBetonFromMoneyPageToChild,
       
         urlMappingBoxCulvertFromMoneyMasterToMoneyPage,
         urlMappingBoxCulvertFromMoneyMasterToVariant,
-        urlMappingBoxCulvert,
+        urlMappingBoxCulvertFromMoneyMasterToChild,
+        urlMappingHargaBoxCulvertFromMoneyPageToVariant,
+        urlMappingHargaBoxCulvertFromMoneyPageToChild,
+      
         urlMappingUDitchFromMoneyMasterToMoneyPage,
         urlMappingUDitchFromMoneyMasterToVariant,
-        urlMappingUditch
+        urlMappingUDitchFromMoneyMasterToChild,
+       urlMappingHargaUDitchFromMoneyPageToVariant,
+       urlMappingHargaUDitchFromMoneyPageToChild
+      
+      
     ];
 
     var foundIndex = -1;
@@ -652,15 +671,29 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingPipaBeton[cleanUrlProdukSaluranKons]) {
+    if (urlMappingPipaBetonFromMoneyMasterToChild[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingPipaBeton,
+            urlMappingPipaBetonFromMoneyMasterToChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+   if (urlMappingHargaPipaBetonFromMoneyPageToChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaPipaBetonFromMoneyPageToChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Harga Pipa Beton', url: 'https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -682,6 +715,20 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
+    if (urlMappingBuisBetonFromMoneyMasterToChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingBuisBetonFromMoneyMasterToChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Buis Beton', url: 'https://www.betonjayareadymix.com/p/buis-beton.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
     if (urlMappingBuisBetonFromMoneyMasterToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
             urlMappingBuisBetonFromMoneyMasterToVariant,
@@ -698,6 +745,20 @@ function initProdukSaluranPost() {
     if (urlMappingHargaBuisBetonFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
             urlMappingHargaBuisBetonFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Buis Beton', url: 'https://www.betonjayareadymix.com/p/buis-beton.html' },
+                { name: 'Harga Buis Beton', url: 'https://www.betonjayareadymix.com/2021/03/harga-buis-beton.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaBuisBetonFromMoneyPageToChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaBuisBetonFromMoneyPageToChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
@@ -739,15 +800,43 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingBoxCulvert[cleanUrlProdukSaluranKons]) {
+    if (urlMappingBoxCulvertFromMoneyMasterToChild[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingBoxCulvert,
+            urlMappingBoxCulvertFromMoneyMasterToChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Box Culvert', url: 'https://www.betonjayareadymix.com/p/box-culvert.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaBoxCulvertFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaBoxCulvertFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Box Culvert', url: 'https://www.betonjayareadymix.com/p/box-culvert.html' },
+                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html"}
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaBoxCulvertFromMoneyPageToChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaBoxCulvertFromMoneyPageToChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Box Culvert', url: 'https://www.betonjayareadymix.com/p/box-culvert.html' },
+                { name: 'Harga Box Culvert Beton Precast', url: 'https://www.betonjayareadymix.com/2021/04/harga-box-culvert-beton-precast.html"}
             ],
             'PRODUK_KONSTRUKSI'
         );
@@ -782,9 +871,9 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingUditch[cleanUrlProdukSaluranKons]) {
+    if (urlMappingUDitchFromMoneyMasterToChild[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingUditch,
+            urlMappingUDitchFromMoneyMasterToChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
@@ -795,6 +884,36 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
+    if (urlMappingHargaUDitchFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaUDitchFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'U Ditch', url: 'https://www.betonjayareadymix.com/p/u-ditch.html' },
+                { name: 'Harga U Ditch', url: 'https://www.betonjayareadymix.com/2021/04/harga-u-ditch.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  if (urlMappingHargaUDitchFromMoneyPageToChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaUDitchFromMoneyPageToChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'U Ditch', url: 'https://www.betonjayareadymix.com/p/u-ditch.html' },
+                { name: 'Harga U Ditch', url: 'https://www.betonjayareadymix.com/2021/04/harga-u-ditch.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
+  
 //akhir tag initProdukSaluranPost
 }
 // ═══════════════════════════════════════════════════════════
