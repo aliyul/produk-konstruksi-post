@@ -129,15 +129,23 @@ const urlMappingPipaBetonFromMoneyMasterToVariant = {
 };
 
 // ═════════════════════════════════════════════════════════════════════
-// 📂 PARENT: saluran-beton (Money-Page)
-// ➔ CHILD: Variant
+// 📂 PARENT: saluran-beton (Money-Master)
+// ➔ CHILD: Variant (Info, Harga, Ukuran, Kelebihan/Kekurangan)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingSaluranBetonFromMoneyMasterToVariant = {
+  // ─── HARGA & JUAL (Intent Komersial) ───
   "https://www.betonjayareadymix.com/2022/02/harga-saluran-beton.html": "Harga Saluran Beton",
   "https://www.betonjayareadymix.com/2022/02/jual-saluran-beton.html": "Jual Saluran Beton",
+  
+  // ─── SPESIFIKASI & UKURAN ───
   "https://www.betonjayareadymix.com/2022/02/ukuran-saluran-beton.html": "Ukuran Saluran Beton",
+  "https://www.betonjayareadymix.com/2022/02/kekuatan-saluran-beton.html": "Kekuatan Saluran Beton",
+  
+  // ─── INFO & EDUKASI ───
   "https://www.betonjayareadymix.com/2022/02/kelebihan-saluran-beton.html": "Kelebihan Saluran Beton",
-  "https://www.betonjayareadymix.com/2022/02/kekurangan-saluran-beton.html": "Kekurangan Saluran Beton"
+  "https://www.betonjayareadymix.com/2022/02/kekurangan-saluran-beton.html": "Kekurangan Saluran Beton",
+  "https://www.betonjayareadymix.com/2022/02/kegunaan-saluran-beton.html": "Kegunaan Saluran Beton",
+  "https://www.betonjayareadymix.com/2022/02/arti-saluran-beton.html": "Arti Saluran Beton"
 };
 
 // ═════════════════════════════════════════════════════════════════════
