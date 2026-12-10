@@ -21,6 +21,28 @@ const urlMappingGorongGorongFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton.html": "Gorong-Gorong Beton",
   "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton.html": "Harga Gorong-Gorong Beton"
 };
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: gorong-gorong-beton (Money-Page)
+// ➔ CHILD: Variant (Ukuran, Aplikasi, & Standar)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingGorongGorongBetonFromMoneyPageToVariant = {
+  
+  // ─── UKURAN SPESIFIK (DIMENSI) ───
+  "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton-40x40-cm.html": "Gorong Gorong Beton 40x40 cm",
+  "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton-50x50-cm.html": "Gorong Gorong Beton 50x50 cm",
+  "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton-60x60-cm.html": "Gorong Gorong Beton 60x60 cm",
+
+  // ─── APLIKASI & FUNGSI ───
+  "https://www.betonjayareadymix.com/2022/02/ukuran-gorong-gorong-beton-perumahan.html": "Ukuran Gorong Gorong Beton Perumahan",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-gorong-gorong-beton-jalan.html": "Ukuran Gorong Gorong Beton Jalan",
+  "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton-sesuai-kapasitas-air.html": "Gorong Gorong Beton Sesuai Kapasitas Air",
+
+  // ─── STANDAR, PERBANDINGAN & UMUM ───
+ // "https://www.betonjayareadymix.com/2022/02/ukuran-standar-gorong-gorong-beton.html": "Ukuran Standar Gorong Gorong Beton",
+  "https://www.betonjayareadymix.com/2022/02/perbandingan-ukuran-gorong-gorong-beton.html": "Perbandingan Ukuran Gorong Gorong Beton",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-gorong-gorong-beton-per-meter.html": "Ukuran Gorong Gorong Beton Per Meter",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-gorong-gorong-beton.html": "Ukuran Gorong Gorong Beton"
+};
 
 const urlMappingPipaBetonFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase.html": "Pipa Beton Drainase",
@@ -239,7 +261,7 @@ const urlMappingHargaUDitchFromMoneyPageToVariant = {
 // 📁 GORONG-GORONG BETON
 // Parent: Gorong Gorong Beton (/p/gorong-gorong-beton.html)
 // ============================================================
-const urlMappingGorongBeton = {
+const urlMappingGorongBetonFromMoneyPageToMoneyChild = {
     // [MONEY_MASTER]
   //  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton.html": "Harga Gorong Gorong Beton",
    // "https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton-sesuai-kapasitas-air.html": "Gorong gorong beton Kapasitas Air",
@@ -568,7 +590,10 @@ const urlMappingHargaUDitchFromMoneyPageToChild = {
 
     var ALL_MAPPINGS = [
         urlMappingGorongGorongFromMoneyMasterToMoneyPage,
-        urlMappingGorongBeton,
+        urlMappingGorongGorongBetonFromMoneyPageToVariant,
+      
+        urlMappingGorongBetonFromMoneyPageToMoneyChild,
+      
         urlMappingSaluranBetonFromMoneyMasterToVariant,
         urlMappingSaluranBeton,
         urlMappingPipaBetonFromMoneyMasterToMoneyPage,
@@ -671,9 +696,23 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingGorongBeton[cleanUrlProdukSaluranKons]) {
+   if (urlMappingGorongGorongBetonFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingGorongBeton,
+            urlMappingGorongGorongBetonFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Gorong Gorong', url: 'https://www.betonjayareadymix.com/p/gorong-gorong.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
+    if (urlMappingGorongBetonFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingGorongBetonFromMoneyPageToMoneyChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
