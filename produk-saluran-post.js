@@ -83,14 +83,26 @@ const urlMappingHargaBuisBetonFromMoneyPageToVariant = {
   
 };
 // ═════════════════════════════════════════════════════════════════════
-// 📂 PARENT: pipa-beton (Money-Page)
-// ➔ CHILD: Variant
+// 📂 PARENT: pipa-beton (Money-Master)
+// ➔ CHILD: Variant (Info, Spesifikasi, Ukuran, Modifier)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingPipaBetonFromMoneyMasterToVariant = {
+  // ─── INFO & MODIFIER UMUM ───
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-murah.html": "Pipa Beton Murah",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-terbaru.html": "Pipa Beton Terbaru",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-ukuran.html": "Pipa Beton Ukuran",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-diameter.html": "Pipa Beton Diameter",
+  
+  // ─── SPESIFIKASI & UKURAN DETAIL ───
   "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-150-mm.html": "Ukuran Pipa Beton 150 mm",
   "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-200-mm.html": "Ukuran Pipa Beton 200 mm",
   "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-300-mm.html": "Ukuran Pipa Beton 300 mm",
-  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-400-mm.html": "Ukuran Pipa Beton 400 mm"
+  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-400-mm.html": "Ukuran Pipa Beton 400 mm",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-untuk-gorong-gorong.html": "Ukuran Pipa Beton untuk Gorong Gorong",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-vs-kapasitas-aliran.html": "Ukuran Pipa Beton vs Kapasitas Aliran",
+  "https://www.betonjayareadymix.com/2022/02/ketebalan-dinding-pipa-beton.html": "Ketebalan Dinding Pipa Beton",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-untuk-drainase.html": "Ukuran Pipa Beton untuk Drainase",
+  "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-standar-sni.html": "Ukuran Pipa Beton Standar SNI"
 };
 
 // ═════════════════════════════════════════════════════════════════════
@@ -265,54 +277,84 @@ const urlMappingSaluranBeton = {
     */
 };
 
-// ============================================================
-// 📁 PIPA BETON
-// Parent: Pipa Beton (/p/pipa-beton.html)
-// ============================================================
-const urlMappingPipaBetonFromMoneyMasterToChild = {
-    // [MONEY_MASTER]
-  //  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
-   // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast",
-
-    // [MONEY_CHILD] - brand SCG
-   // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-jakarta.html": "Pipa Beton SCG Jakarta",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-bogor.html": "Pipa Beton SCG Bogor",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-depok.html": "Pipa Beton SCG Depok",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-tangerang.html": "Pipa Beton SCG Tangerang",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-bekasi.html": "Pipa Beton SCG Bekasi",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-karawang.html": "Pipa Beton SCG Karawang",
-    // [SUB2]
-    /*
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast.html": "Pipa Beton Precast",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-cor.html": "Pipa Beton Cor",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase.html": "Pipa Beton Drainase",
-    // [VARIANT] - ukuran
-    "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-150-mm.html": "Ukuran Pipa Beton 150 mm",
-    "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-200-mm.html": "Ukuran Pipa Beton 200 mm",
-    "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-300-mm.html": "Ukuran Pipa Beton 300 mm",
-    "https://www.betonjayareadymix.com/2022/02/ukuran-pipa-beton-400-mm.html": "Ukuran Pipa Beton 400 mm",
-    */
-    // [SUB2] - lokasi
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-jakarta.html": "Pipa Beton Jakarta",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-bogor.html": "Pipa Beton Bogor",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-depok.html": "Pipa Beton Depok",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-tangerang.html": "Pipa Beton Tangerang",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-bekasi.html": "Pipa Beton Bekasi",
-    "https://www.betonjayareadymix.com/2022/02/pipa-beton-karawang.html": "Pipa Beton Karawang"
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton (Money-Master)
+// ➔ CHILD: Money-Child (Lokasi - Intent Produk Umum)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-jakarta.html": "Pipa Beton Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-bogor.html": "Pipa Beton Bogor",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-depok.html": "Pipa Beton Depok",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-tangerang.html": "Pipa Beton Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-bekasi.html": "Pipa Beton Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-karawang.html": "Pipa Beton Karawang"
 };
-const urlMappingHargaPipaBetonFromMoneyPageToChild = {
-    // [MONEY_CHILD] - lokasi
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-jakarta.html": "Harga Pipa Beton Jakarta",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bogor.html": "Harga Pipa Beton Bogor",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-depok.html": "Harga Pipa Beton Depok",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-tangerang.html": "Harga Pipa Beton Tangerang",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bekasi.html": "Harga Pipa Beton Bekasi",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-karawang.html": "Harga Pipa Beton Karawang",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bandung.html": "Harga Pipa Beton Bandung",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-purwakarta.html": "Harga Pipa Beton Purwakarta",
-    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-surabaya.html": "Harga Pipa Beton Surabaya"
-}
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton-scg (Money-Page / Brand Hub)
+// ➔ CHILD: Variant (Info, Harga, Spesifikasi SCG)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonScgFromMoneyPageToVariant = {
+  // Info & Brand
+  "https://www.betonjayareadymix.com/2022/02/pipa-scg.html": "Pipa SCG",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html": "Pipa Beton SCG",
+  
+  // Harga
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
+  
+  // Spesifikasi & Keunggulan
+  "https://www.betonjayareadymix.com/2022/02/keunggulan-pipa-beton-scg.html": "Keunggulan Pipa Beton SCG",
+  "https://www.betonjayareadymix.com/2022/02/perbandingan-pipa-scg-vs-lokal.html": "Perbandingan Pipa SCG vs Lokal",
+  "https://www.betonjayareadymix.com/2022/02/spesifikasi-pipa-scg.html": "Spesifikasi Pipa SCG"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton-scg (Money-Page / Brand Hub)
+// ➔ CHILD: Money-Child (Lokasi - Intent Brand SCG)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonScgFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-jakarta.html": "Pipa Beton SCG Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-bogor.html": "Pipa Beton SCG Bogor",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-depok.html": "Pipa Beton SCG Depok",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-tangerang.html": "Pipa Beton SCG Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-bekasi.html": "Pipa Beton SCG Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg-karawang.html": "Pipa Beton SCG Karawang"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton-drainase (Money-Page / Application Hub)
+// ➔ CHILD: Money-Child (Lokasi - Intent Aplikasi Drainase)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-jakarta.html": "Pipa Beton Drainase Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-bogor.html": "Pipa Beton Drainase Bogor",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-depok.html": "Pipa Beton Drainase Depok",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-tangerang.html": "Pipa Beton Drainase Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-bekasi.html": "Pipa Beton Drainase Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-karawang.html": "Pipa Beton Drainase Karawang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-bandung.html": "Pipa Beton Drainase Bandung",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-surabaya.html": "Pipa Beton Drainase Surabaya"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-pipa-beton (Money-Page / Pricing Hub)
+// ➔ CHILD: Variant (Harga Spesifik)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaPipaBetonFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-pipa-beton (Money-Page / Pricing Hub)
+// ➔ CHILD: Money-Child (Lokasi - Intent Harga)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaPipaBetonFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-jakarta.html": "Harga Pipa Beton Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bogor.html": "Harga Pipa Beton Bogor",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-depok.html": "Harga Pipa Beton Depok",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-tangerang.html": "Harga Pipa Beton Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bekasi.html": "Harga Pipa Beton Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-karawang.html": "Harga Pipa Beton Karawang",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-bandung.html": "Harga Pipa Beton Bandung",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-purwakarta.html": "Harga Pipa Beton Purwakarta",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-surabaya.html": "Harga Pipa Beton Surabaya"
+};
 // ============================================================
 // 📁 BUIS BETON
 // Parent: Buis Beton Precast (/p/buis-beton-precast.html)
@@ -532,8 +574,13 @@ const urlMappingHargaUDitchFromMoneyPageToChild = {
         urlMappingSaluranBeton,
         urlMappingPipaBetonFromMoneyMasterToMoneyPage,
         urlMappingPipaBetonFromMoneyMasterToVariant,
-        urlMappingPipaBetonFromMoneyMasterToChild,
-       urlMappingHargaPipaBetonFromMoneyPageToChild,
+        urlMappingPipaBetonFromMoneyMasterToMoneyChild,
+        urlMappingPipaBetonScgFromMoneyPageToVariant,
+        urlMappingPipaBetonScgFromMoneyPageToMoneyChild,
+        urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild,
+  
+        urlMappingHargaPipaBetonFromMoneyPageToVariant,
+        urlMappingHargaPipaBetonFromMoneyPageToMoneyChild,
       
         urlMappingBuisBetonFromMoneyMasterToMoneyPage,
          urlMappingBuisBetonFromMoneyMasterToChild,
@@ -699,9 +746,9 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-    if (urlMappingPipaBetonFromMoneyMasterToChild[cleanUrlProdukSaluranKons]) {
+    if (urlMappingPipaBetonFromMoneyMasterToMoneyChild[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingPipaBetonFromMoneyMasterToChild,
+            urlMappingPipaBetonFromMoneyMasterToMoneyChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
@@ -712,9 +759,66 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
-   if (urlMappingHargaPipaBetonFromMoneyPageToChild[cleanUrlProdukSaluranKons]) {
+   if (urlMappingPipaBetonScgFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
-            urlMappingHargaPipaBetonFromMoneyPageToChild,
+            urlMappingPipaBetonScgFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Pipa Beton Scg', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingPipaBetonScgFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingPipaBetonScgFromMoneyPageToMoneyChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Pipa Beton Scg', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Pipa Beton Drainase', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
+  if (urlMappingHargaPipaBetonFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaPipaBetonFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Harga Pipa Beton', url: 'https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+   if (urlMappingHargaPipaBetonFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaPipaBetonFromMoneyPageToMoneyChild,
             cleanUrlProdukSaluranKons,
             [
                 { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
