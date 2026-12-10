@@ -23,12 +23,13 @@ const urlMappingGorongGorongFromMoneyMasterToMoneyPage = {
 };
 
 const urlMappingPipaBetonFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase.html": "Pipa Beton Drainase",
     "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html": "Pipa Beton SCG", 
-  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
   "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast.html": "Pipa Beton Precast",
   "https://www.betonjayareadymix.com/2022/02/pipa-beton-cor.html": "Pipa Beton Cor",
-  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
-  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton"
+ // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
+  //  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG"
 };
 
 // Saluran Beton tidak memiliki MP terpisah di bawahnya
@@ -298,9 +299,6 @@ const urlMappingPipaBetonScgFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2022/02/pipa-scg.html": "Pipa SCG",
   "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html": "Pipa Beton SCG",
   
-  // Harga
-  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
-  
   // Spesifikasi & Keunggulan
   "https://www.betonjayareadymix.com/2022/02/keunggulan-pipa-beton-scg.html": "Keunggulan Pipa Beton SCG",
   "https://www.betonjayareadymix.com/2022/02/perbandingan-pipa-scg-vs-lokal.html": "Perbandingan Pipa SCG vs Lokal",
@@ -337,7 +335,8 @@ const urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild = {
 // ➔ CHILD: Variant (Harga Spesifik)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingHargaPipaBetonFromMoneyPageToVariant = {
-  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
+ // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
+    "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
   "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
 };
 // ═════════════════════════════════════════════════════════════════════
