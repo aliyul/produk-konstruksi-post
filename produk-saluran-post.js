@@ -406,13 +406,21 @@ const urlMappingHargaBuisBetonFromMoneyPageToChild = {
 // Parent: Box Culvert Beton Precast (/p/box-culvert-beton-precast.html)
 // ============================================================
 const urlMappingBoxCulvertFromMoneyMasterToChild = {
-
     // [MONEY_CHILD] - lokasi
-   // ─── LOKASI (JUAL & HARGA LOKAL) ───
-  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-surabaya.html": "Jual Box Culvert Surabaya",
-  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-balikpapan.html": "Jual Box Culvert Balikpapan",
-  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-semarang.html": "Jual Box Culvert Semarang",
+  // ─── JUAL + LOKASI (Intent Availability/Supplier Lokal) ───
   "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-jakarta.html": "Jual Box Culvert Jakarta",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-surabaya.html": "Jual Box Culvert Surabaya",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-semarang.html": "Jual Box Culvert Semarang",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-balikpapan.html": "Jual Box Culvert Balikpapan",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-bogor.html": "Jual Box Culvert Bogor",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-depok.html": "Jual Box Culvert Depok",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-tangerang.html": "Jual Box Culvert Tangerang",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-bekasi.html": "Jual Box Culvert Bekasi",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-karawang.html": "Jual Box Culvert Karawang",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-bandung.html": "Jual Box Culvert Bandung",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-purwakarta.html": "Jual Box Culvert Purwakarta",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-tasikmalaya.html": "Jual Box Culvert Tasikmalaya",
+  "https://www.betonjayareadymix.com/2021/04/jual-box-culvert-cirebon.html": "Jual Box Culvert Cirebon",
   
   // Catatan: URL "harga-box-culvert-purwakarta" mengandung lokasi. 
     "https://www.betonjayareadymix.com/2021/04/box-culvert-malang.html": "Box Culvert Malang"
