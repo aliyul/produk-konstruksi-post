@@ -112,7 +112,7 @@ const urlMappingSaluranBetonFromMoneyMasterToVariant = {
 const urlMappingBoxCulvertFromMoneyMasterToVariant = {
    // ─── INFORMASI & ANALISA ───
   "https://www.betonjayareadymix.com/2021/04/box-culvert-indonesia.html": "Box Culvert Indonesia",
-  "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-box-culvert.html": "Analisa Pemasangan Box Culvert",
+  // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-box-culvert.html": "Analisa Pemasangan Box Culvert",
   "https://www.betonjayareadymix.com/2021/04/arti-box-culvert.html": "Arti Box Culvert",
   "https://www.betonjayareadymix.com/2021/04/kekuatan-box-culvert.html": "Kekuatan Box Culvert",
   "https://www.betonjayareadymix.com/2021/04/kekurangan-box-culvert.html": "Kekurangan Box Culvert",
