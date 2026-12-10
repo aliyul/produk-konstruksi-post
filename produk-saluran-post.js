@@ -186,36 +186,36 @@ const urlMappingHargaBoxCulvertFromMoneyPageToVariant = {
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingUDitchFromMoneyMasterToVariant = {
   // Ukuran
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-40x40x120.html": "U-Ditch 40x40x120",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-60x60.html": "U-Ditch 60x60",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-70x70.html": "U-Ditch 70x70",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-80x80.html": "U-Ditch 80x80",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-90x90.html": "U-Ditch 90x90",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-40x40x120.html": "U Ditch 40x40x120",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-60x60.html": "U Ditch 60x60",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-70x70.html": "U Ditch 70x70",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-80x80.html": "U Ditch 80x80",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-90x90.html": "U Ditch 90x90",
   
   // Merek
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-precast.html": "U-Ditch Precast",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-dusaspun.html": "U-Ditch Dusaspun",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-scg.html": "U-Ditch SCG",
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-wika-beton.html": "U-Ditch Wika Beton",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-precast.html": "U Ditch Precast",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-dusaspun.html": "U Ditch Dusaspun",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-scg.html": "U Ditch SCG",
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-wika-beton.html": "U Ditch Wika Beton",
   
   // Informasi & Biaya
-  "https://www.betonjayareadymix.com/2021/04/fungsi-u-ditch.html": "Fungsi U-Ditch",
-  "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-u-ditch.html": "Analisa Pemasangan U-Ditch",
-  "https://www.betonjayareadymix.com/2021/04/saluran-u-ditch-jalan.html": "Saluran U-Ditch Jalan",
-  "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U-Ditch",
-  "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U-Ditch",
-  "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U-Ditch Beton",
-  "https://www.betonjayareadymix.com/2021/04/ukuran-cover-u-ditch.html": "Ukuran Cover U-Ditch"
+  "https://www.betonjayareadymix.com/2021/04/fungsi-u-ditch.html": "Fungsi U Ditch",
+  // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-u-ditch.html": "Analisa Pemasangan U Ditch",
+  "https://www.betonjayareadymix.com/2021/04/saluran-u-ditch-jalan.html": "Saluran U Ditch Jalan",
+  "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U Ditch",
+  // ini jasa "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U Ditch",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U Ditch Beton",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-cover-u-ditch.html": "Ukuran Cover U Ditch"
 };
 const urlMappingHargaUDitchFromMoneyPageToVariant = {
-    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-40.html": "Harga U-Ditch 40x40",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-60.html": "Harga U-Ditch 40x60",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-k350.html": "Harga U-Ditch K350",
-   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-dusaspun.html": "Harga U-Ditch Dusaspun",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-duracon.html": "Harga U-Ditch Duracon",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-precon.html": "Harga U-Ditch Precon",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-asiacon.html": "Harga U-Ditch Asiacon",
-  "https://www.betonjayareadymix.com/2021/04/harga-cover-tutup-u-ditch.html": "Harga Cover Tutup U-Ditch"
+    "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-40.html": "Harga U Ditch 40x40",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-40-x-60.html": "Harga U Ditch 40x60",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-k350.html": "Harga U Ditch K350",
+   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-dusaspun.html": "Harga U Ditch Dusaspun",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-duracon.html": "Harga U Ditch Duracon",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-precon.html": "Harga U Ditch Precon",
+  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-asiacon.html": "Harga U Ditch Asiacon",
+  "https://www.betonjayareadymix.com/2021/04/harga-cover-tutup-u-ditch.html": "Harga Cover Tutup U Ditch"
 
 };
 // ═══════════════════════════════════════════════════════════
