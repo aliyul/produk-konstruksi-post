@@ -348,6 +348,25 @@ const urlMappingPipaBetonScgFromMoneyPageToMoneyChild = {
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: pipa-beton-drainase (Money-Page / Application Hub)
+// ➔ CHILD: Variant (Aplikasi Spesifik & Fungsi)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonDrainaseFromMoneyPageToVariant = {
+  
+  // ─── APLIKASI BERDASARKAN SEKTOR ───
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-bandara.html": "Pipa Beton Drainase Bandara",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-pertanian.html": "Pipa Beton Drainase Pertanian",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-industri.html": "Pipa Beton Drainase Industri",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-perumahan.html": "Pipa Beton Drainase Perumahan",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase-jalan-raya.html": "Pipa Beton Drainase Jalan Raya",
+  
+  // ─── FUNGSI SPESIFIK ───
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-gorong-gorong.html": "Pipa Beton Gorong Gorong",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-saluran-air.html": "Pipa Beton Saluran Air"
+};
+
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton-drainase (Money-Page / Application Hub)
 // ➔ CHILD: Money-Child (Lokasi - Intent Aplikasi Drainase)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild = {
@@ -610,6 +629,8 @@ const urlMappingHargaUDitchFromMoneyPageToChild = {
         urlMappingPipaBetonFromMoneyMasterToMoneyChild,
         urlMappingPipaBetonScgFromMoneyPageToVariant,
         urlMappingPipaBetonScgFromMoneyPageToMoneyChild,
+
+        urlMappingPipaBetonDrainaseFromMoneyPageToVariant,
         urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild,
   
         urlMappingHargaPipaBetonFromMoneyPageToVariant,
@@ -830,6 +851,20 @@ function initProdukSaluranPost() {
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
                 { name: 'Pipa Beton Scg', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+    if (urlMappingPipaBetonDrainaseFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingPipaBetonDrainaseFromMoneyPageToVariant,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Pipa Beton Drainase', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-drainase.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
