@@ -327,7 +327,7 @@ const urlMappingPipaBetonFromMoneyMasterToMoneyChild = {
 const urlMappingPipaBetonScgFromMoneyPageToVariant = {
   // Info & Brand
   "https://www.betonjayareadymix.com/2022/02/pipa-scg.html": "Pipa SCG",
-  "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html": "Pipa Beton SCG",
+ // "https://www.betonjayareadymix.com/2022/02/pipa-beton-scg.html": "Pipa Beton SCG",
   
   // Spesifikasi & Keunggulan
   "https://www.betonjayareadymix.com/2022/02/keunggulan-pipa-beton-scg.html": "Keunggulan Pipa Beton SCG",
