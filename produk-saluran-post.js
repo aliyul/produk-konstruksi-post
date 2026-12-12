@@ -22,6 +22,18 @@ const urlMappingGorongGorongFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton.html": "Harga Gorong-Gorong Beton"
 };
 // ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-gorong-gorong-beton (Money-Page / Pricing Hub)
+// ➔ CHILD: Money-Child (Lokasi - Intent Harga Lokal)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaGorongGorongBetonFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-jakarta.html": "Harga Gorong Gorong Beton Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-bogor.html": "Harga Gorong Gorong Beton Bogor",
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-depok.html": "Harga Gorong Gorong Beton Depok",
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-tangerang.html": "Harga Gorong Gorong Beton Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-bekasi.html": "Harga Gorong Gorong Beton Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton-karawang.html": "Harga Gorong Gorong Beton Karawang"
+};
+// ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: gorong-gorong-beton (Money-Page)
 // ➔ CHILD: Variant (Ukuran, Aplikasi, & Standar)
 // ═════════════════════════════════════════════════════════════════════
@@ -723,8 +735,8 @@ const urlMappingHargaUDitchFromMoneyPageToChild = {
 
     var ALL_MAPPINGS = [
         urlMappingGorongGorongFromMoneyMasterToMoneyPage,
+        urlMappingHargaGorongGorongBetonFromMoneyPageToMoneyChild,
         urlMappingGorongGorongBetonFromMoneyPageToVariant,
-      
         urlMappingGorongBetonFromMoneyPageToMoneyChild,
       
         urlMappingSaluranBetonFromMoneyMasterToVariant,
@@ -832,6 +844,21 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
+    if (urlMappingHargaGorongGorongBetonFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingHargaGorongGorongBetonFromMoneyPageToMoneyChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Gorong Gorong', url: 'https://www.betonjayareadymix.com/p/gorong-gorong.html' },
+                 { name: 'Gorong Gorong Beton', url: 'https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
    if (urlMappingGorongGorongBetonFromMoneyPageToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
             urlMappingGorongGorongBetonFromMoneyPageToVariant,
