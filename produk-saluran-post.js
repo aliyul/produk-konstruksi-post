@@ -53,7 +53,20 @@ const urlMappingPipaBetonFromMoneyMasterToMoneyPage = {
  // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
   //  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG"
 };
-
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: pipa-beton-precast (Money-Page / Tipe Spesifik)
+// ➔ CHILD: Money-Child (Lokasi - Intent Produk Precast Lokal)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPipaBetonPrecastFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-jakarta.html": "Pipa Beton Precast Jakarta",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-bogor.html": "Pipa Beton Precast Bogor",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-depok.html": "Pipa Beton Precast Depok",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-tangerang.html": "Pipa Beton Precast Tangerang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-bekasi.html": "Pipa Beton Precast Bekasi",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-karawang.html": "Pipa Beton Precast Karawang",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-bandung.html": "Pipa Beton Precast Bandung",
+  "https://www.betonjayareadymix.com/2022/02/pipa-beton-precast-purwakarta.html": "Pipa Beton Precast Purwakarta"
+};
 // Saluran Beton tidak memiliki MP terpisah di bawahnya
 // Semua variant langsung di bawah MM
 
@@ -717,6 +730,7 @@ const urlMappingHargaUDitchFromMoneyPageToChild = {
         urlMappingSaluranBetonFromMoneyMasterToVariant,
         urlMappingSaluranBeton,
         urlMappingPipaBetonFromMoneyMasterToMoneyPage,
+        urlMappingPipaBetonPrecastFromMoneyPageToMoneyChild,
         urlMappingPipaBetonFromMoneyMasterToVariant,
         urlMappingPipaBetonFromMoneyMasterToMoneyChild,
         urlMappingPipaBetonScgFromMoneyPageToVariant,
@@ -893,6 +907,21 @@ function initProdukSaluranPost() {
             'PRODUK_KONSTRUKSI'
         );
     }
+  if (urlMappingPipaBetonPrecastFromMoneyPageToMoneyChild[cleanUrlProdukSaluranKons]) {
+        generateBreadcrumbShared(
+            urlMappingPipaBetonPrecastFromMoneyPageToMoneyChild,
+            cleanUrlProdukSaluranKons,
+            [
+                { name: 'Produk Konstruksi', url: 'https://www.betonjayareadymix.com/p/produk-konstruksi.html' },
+                { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
+                { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
+                { name: 'Pipa Beton', url: 'https://www.betonjayareadymix.com/p/pipa-beton.html' },
+                { name: 'Pipa Beton Precast', url: 'https://www.betonjayareadymix.com/2022/02/pipa-beton-precast.html' }
+            ],
+            'PRODUK_KONSTRUKSI'
+        );
+    }
+  
     if (urlMappingPipaBetonFromMoneyMasterToVariant[cleanUrlProdukSaluranKons]) {
         generateBreadcrumbShared(
             urlMappingPipaBetonFromMoneyMasterToVariant,
