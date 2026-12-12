@@ -65,29 +65,50 @@ const urlMappingPipaBetonFromMoneyMasterToMoneyPage = {
 // ➔ CHILD: Variant (Aplikasi, Merek, & Spesifikasi Harga)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingBuisBetonFromMoneyMasterToVariant = {
-  // Berdasarkan Aplikasi
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-sumur-resapan.html": "Buis Beton Sumur Resapan",
+    // ─── BRAND ───
+    "https://www.betonjayareadymix.com/2021/03/buis-beton-precon.html": "Buis Beton Precon",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-asiacon.html": "Buis Beton Asiacon",
+ /// "https://www.betonjayareadymix.com/2021/03/buis-beton-dusaspun.html": "Buis Beton Dusaspun",
+  "https://www.betonjayareadymix.com/2022/01/buis-beton-scg.html": "Buis Beton SCG",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-cisangkan.html": "Buis Beton Cisangkan",
+  
+  // ─── TIPE / BENTUK ───
+    "https://www.betonjayareadymix.com/2021/03/buis-beton-bulat.html": "Buis Beton Bulat",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-kotak.html": "Buis Beton Kotak",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-bertulang.html": "Buis Beton Bertulang",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-belah.html": "Buis Beton Belah",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-setengah-lingkaran.html": "Buis Beton Setengah Lingkaran",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-tanpa-lubang.html": "Buis Beton Tanpa Lubang",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-rcp.html": "Buis Beton RCP",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-bertulang.html": "Buis Beton Bertulang",
+  
+  // ─── APLIKASI ───
+   "https://www.betonjayareadymix.com/2021/03/buis-beton-sumur-resapan.html": "Buis Beton Sumur Resapan",
   "https://www.betonjayareadymix.com/2021/03/buis-beton-gorong-gorong.html": "Buis Beton Gorong-Gorong",
   "https://www.betonjayareadymix.com/2021/03/buis-beton-riol.html": "Buis Beton Riol",
   "https://www.betonjayareadymix.com/2021/03/buis-beton-saluran.html": "Buis Beton Saluran",
   "https://www.betonjayareadymix.com/2021/03/buis-beton-u.html": "Buis Beton U",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-biopori.html": "Buis Beton Biopori",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-kolam.html": "Buis Beton Kolam",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-pondasi-cyclop.html": "Buis Beton Pondasi Cyclop",
+  "https://www.betonjayareadymix.com/2021/03/sumur-resapan-buis-beton-scg.html": "Sumur Resapan Buis Beton SCG",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-saluran-air.html": "Buis Beton Saluran Air",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-proyek.html": "Buis Beton Proyek",
   
-  // Berdasarkan Merek
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-precon.html": "Buis Beton Precon",
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-asiacon.html": "Buis Beton Asiacon",
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-dusaspun.html": "Buis Beton Dusaspun",
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-scg.html": "Buis Beton SCG",
-  
-  // Berdasarkan Bentuk/Spesifikasi
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-bulat.html": "Buis Beton Bulat",
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-kotak.html": "Buis Beton Kotak",
-  "https://www.betonjayareadymix.com/2021/03/buis-beton-bertulang.html": "Buis Beton Bertulang",
-  
-  // Variant Ukuran (dikoreksi dari Sub-Pillar)
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-80-cm.html": "Ukuran Buis Beton Diameter 80 cm",
+  // ─── UKURAN ───
+    "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-80-cm.html": "Ukuran Buis Beton Diameter 80 cm",
   "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-diameter-100-cm.html": "Ukuran Buis Beton Diameter 100 cm",
   "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-untuk-sumur.html": "Ukuran Buis Beton untuk Sumur",
-  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-saluran-air.html": "Ukuran Buis Beton Saluran Air"
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-saluran-air.html": "Ukuran Buis Beton Saluran Air",
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-diameter-100-cm.html": "Buis Beton Diameter 100 cm",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-u.html": "Ukuran Buis Beton U",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-untuk-septic-tank.html": "Ukuran Buis Beton untuk Septic Tank",
+  "https://www.betonjayareadymix.com/2021/03/ukuran-buis-beton-belah.html": "Ukuran Buis Beton Belah",
+  
+  // ─── MODIFIER / INTENT ───
+  "https://www.betonjayareadymix.com/2021/03/buis-beton-murah.html": "Buis Beton Murah",
+  "https://www.betonjayareadymix.com/2021/03/jual-buis-beton-dusaspun.html": "Jual Buis Beton Dusaspun"
+    
 };
 const urlMappingHargaBuisBetonFromMoneyPageToVariant = {
   // Variant Harga Spesifik
