@@ -379,7 +379,6 @@ const urlMappingHargaUDitchFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-50-x-50.html": "Harga U Ditch 50x50",
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-60-x-80.html": "Harga U Ditch 60x80",
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-60x60.html": "Harga U Ditch 60x60",
-  "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-60-x-60.html": "Harga U Ditch 60x60",
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-ukuran-30.html": "Harga U Ditch Ukuran 30",
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-30-x-30.html": "Harga U Ditch 30x30",
   "https://www.betonjayareadymix.com/2021/04/harga-u-ditch-100x100x120.html": "Harga U Ditch 100x100x120",
