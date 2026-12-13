@@ -454,8 +454,6 @@ const urlMappingGorongBetonFromMoneyPageToMoneyChild = {
 // Parent: Saluran Beton (/p/saluran-beton.html)
 // ============================================================
 const urlMappingSaluranBeton = {
-    // [MONEY_MASTER]
-    //"https://www.betonjayareadymix.com/2022/02/harga-saluran-beton.html": "Harga Saluran Beton",
     // [MONEY_CHILD]
     "https://www.betonjayareadymix.com/2022/02/saluran-beton-jakarta.html": "Saluran Beton Jakarta",
     "https://www.betonjayareadymix.com/2022/02/saluran-beton-bogor.html": "Saluran Beton Bogor",
@@ -463,16 +461,7 @@ const urlMappingSaluranBeton = {
     "https://www.betonjayareadymix.com/2022/02/saluran-beton-tangerang.html": "Saluran Beton Tangerang",
     "https://www.betonjayareadymix.com/2022/02/saluran-beton-bekasi.html": "Saluran Beton Bekasi",
     "https://www.betonjayareadymix.com/2022/02/saluran-beton-karawang.html": "Saluran Beton Karawang"
-    /*
-    // [SUB2]
-    "https://www.betonjayareadymix.com/2022/02/arti-saluran-beton.html": "Arti Saluran Beton",
-    "https://www.betonjayareadymix.com/2022/02/kegunaan-saluran-beton.html": "Kegunaan Saluran Beton",
-    "https://www.betonjayareadymix.com/2022/02/kelebihan-saluran-beton.html": "Kelebihan Saluran Beton",
-    "https://www.betonjayareadymix.com/2022/02/kekurangan-saluran-beton.html": "Kekurangan Saluran Beton",
-    "https://www.betonjayareadymix.com/2022/02/ukuran-saluran-beton.html": "Ukuran Saluran Beton",
-    // [MONEY_MASTER] - jual
-    "https://www.betonjayareadymix.com/2022/02/jual-saluran-beton.html": "Jual Saluran Beton"
-    */
+
 };
 
 // ═════════════════════════════════════════════════════════════════════
