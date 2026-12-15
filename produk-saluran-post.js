@@ -340,8 +340,18 @@ const urlMappingUDitchFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/u-ditch-70x70.html": "U Ditch 70x70",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-80x80.html": "U Ditch 80x80",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-90x90.html": "U Ditch 90x90",
+ 
+  // ─── MODIFIER ───
+  "https://www.betonjayareadymix.com/2021/04/u-ditch-murah.html": "U Ditch Murah",
   
-  // ─── TYPE DS ───
+  // ─── JUAL UMUM ───
+  "https://www.betonjayareadymix.com/2021/04/jual-u-ditch-bekas.html": "Jual U Ditch Bekas",
+
+  "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U Ditch",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U Ditch Beton",
+  "https://www.betonjayareadymix.com/2021/04/ukuran-cover-u-ditch.html": "Ukuran Cover U Ditch",
+
+    // ─── TYPE DS ───
   "https://www.betonjayareadymix.com/2021/04/u-ditch-type-ds-2.html": "U Ditch Type DS 2",
   "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-type-ds-4.html": "Ukuran U Ditch Type DS 4",
   "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-type-ds-2.html": "Ukuran U Ditch Type DS 2",
@@ -350,21 +360,10 @@ const urlMappingUDitchFromMoneyMasterToVariant = {
   
   // ─── INFO TUTUP/COVER ───
   "https://www.betonjayareadymix.com/2021/04/cetakan-tutup-u-ditch.html": "Cetakan Tutup U Ditch",
-  "https://www.betonjayareadymix.com/2021/04/berat-cover-u-ditch.html": "Berat Cover U Ditch",
-  
-  // ─── MODIFIER ───
-  "https://www.betonjayareadymix.com/2021/04/u-ditch-murah.html": "U Ditch Murah",
-  
-  // ─── JUAL UMUM ───
-  "https://www.betonjayareadymix.com/2021/04/jual-u-ditch-bekas.html": "Jual U Ditch Bekas",
-  
-  // Informasi & Biaya
-  "https://www.betonjayareadymix.com/2021/04/fungsi-u-ditch.html": "Fungsi U Ditch",
+  "https://www.betonjayareadymix.com/2021/04/berat-cover-u-ditch.html": "Berat Cover U Ditch"
+
   // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-u-ditch.html": "Analisa Pemasangan U Ditch",
-  "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U Ditch",
-  // ini jasa "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U Ditch",
-  "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U Ditch Beton",
-  "https://www.betonjayareadymix.com/2021/04/ukuran-cover-u-ditch.html": "Ukuran Cover U Ditch"
+    // ini jasa "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U Ditch",
 
 };
 const urlMappingHargaUDitchFromMoneyPageToVariant = {
