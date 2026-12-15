@@ -308,7 +308,7 @@ const urlMappingHargaBoxCulvertFromMoneyPageToVariant = {
 // ➔ CHILD: Variant (Ukuran, Merek, & Biaya)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingUDitchFromMoneyMasterToVariant = {    
-  // ─── BRAND ───
+ // ─── BRAND ───
   "https://www.betonjayareadymix.com/2022/01/u-ditch-scg.html": "U Ditch SCG",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-bep.html": "U Ditch BEP",
   "https://www.betonjayareadymix.com/2021/04/u-ditch-precon.html": "U Ditch Precon",
@@ -361,7 +361,6 @@ const urlMappingUDitchFromMoneyMasterToVariant = {
   // Informasi & Biaya
   "https://www.betonjayareadymix.com/2021/04/fungsi-u-ditch.html": "Fungsi U Ditch",
   // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-u-ditch.html": "Analisa Pemasangan U Ditch",
-  "https://www.betonjayareadymix.com/2021/04/saluran-u-ditch-jalan.html": "Saluran U Ditch Jalan",
   "https://www.betonjayareadymix.com/2021/04/jual-tutup-u-ditch.html": "Jual Tutup U Ditch",
   // ini jasa "https://www.betonjayareadymix.com/2021/04/biaya-pemasangan-u-ditch.html": "Biaya Pemasangan U Ditch",
   "https://www.betonjayareadymix.com/2021/04/ukuran-u-ditch-beton.html": "Ukuran U Ditch Beton",
