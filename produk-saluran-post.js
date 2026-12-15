@@ -838,7 +838,7 @@ function initProdukSaluranPost() {
                 { name: 'Daftar Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/daftar-produk-saluran-drainase.html' },
                 { name: 'Perbandingan Produk Saluran Drainase', url: 'https://www.betonjayareadymix.com/p/perbandingan-produk-saluran-drainase.html' },
                 { name: 'Gorong Gorong', url: 'https://www.betonjayareadymix.com/p/gorong-gorong.html' },
-                 { name: 'Gorong Gorong Beton', url: 'https://www.betonjayareadymix.com/2022/02/gorong-gorong-beton.html' }
+                { name: 'Gorong Gorong Beton', url: 'https://www.betonjayareadymix.com/2022/02/harga-gorong-gorong-beton.html' }
             ],
             'PRODUK_KONSTRUKSI'
         );
