@@ -246,14 +246,12 @@ const urlMappingBoxCulvertFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/box-culvert-300x300.html": "Box Culvert 300x300",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-200x200.html": "Box Culvert 200x200",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-50x50.html": "Box Culvert 50x50",
-
+"https://www.betonjayareadymix.com/2021/04/box-culvert-100-x-100.html": "Box Culvert 100x100",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-80x80.html": "Box Culvert 80x80",
+  
   // ─── INTENT KOMERSIAL UMUM (TANPA LOKASI) ───
   "https://www.betonjayareadymix.com/2021/04/jual-box-culvert.html": "Jual Box Culvert",
   
-  // Ukuran
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-100-x-100.html": "Box Culvert 100x100",
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-80x80.html": "Box Culvert 80x80",
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-600-x-600.html": "Box Culvert 600 x 600",
     // Merek
   "https://www.betonjayareadymix.com/2021/04/box-culvert-dusaspun.html": "Box Culvert Dusaspun",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-wika-beton.html": "Box Culvert Wika Beton",
