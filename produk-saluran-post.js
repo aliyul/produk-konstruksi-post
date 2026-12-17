@@ -233,11 +233,6 @@ const urlMappingSaluranBetonFromMoneyMasterToVariant = {
 const urlMappingBoxCulvertFromMoneyMasterToVariant = {
    // ─── INFORMASI & ANALISA ───
   "https://www.betonjayareadymix.com/2021/04/box-culvert-indonesia.html": "Box Culvert Indonesia",
-  // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-box-culvert.html": "Analisa Pemasangan Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/arti-box-culvert.html": "Arti Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/kekuatan-box-culvert.html": "Kekuatan Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/kekurangan-box-culvert.html": "Kekurangan Box Culvert",
-  "https://www.betonjayareadymix.com/2021/04/box-culvert-sni.html": "Box Culvert SNI",
   
   // ─── SPESIFIKASI UKURAN (TANPA KATA HARGA) ───
   "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-dusaspun.html": "Ukuran Box Culvert Dusaspun",
@@ -275,7 +270,14 @@ const urlMappingBoxCulvertFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/04/saluran-box-culvert.html": "Saluran Box Culvert",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-jalan-tol.html": "Box Culvert Jalan Tol",
   "https://www.betonjayareadymix.com/2021/04/ukuran-box-culvert-precast.html": "Ukuran Box Culvert Precast",
-  "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert"
+  "https://www.betonjayareadymix.com/2021/04/kelebihan-box-culvert.html": "Kelebihan Box Culvert",
+
+  
+   // ini jasa "https://www.betonjayareadymix.com/2021/04/analisa-pemasangan-box-culvert.html": "Analisa Pemasangan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/arti-box-culvert.html": "Arti Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/kekuatan-box-culvert.html": "Kekuatan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/kekurangan-box-culvert.html": "Kekurangan Box Culvert",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-sni.html": "Box Culvert SNI"
   
 };
 const urlMappingHargaBoxCulvertFromMoneyPageToVariant = {
