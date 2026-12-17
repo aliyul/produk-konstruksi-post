@@ -536,7 +536,10 @@ const urlMappingPipaBetonDrainaseFromMoneyPageToMoneyChild = {
 // ➔ CHILD: Variant (Harga Spesifik)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingHargaPipaBetonFromMoneyPageToVariant = {
- // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton",
+ // "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton.html": "Harga Pipa Beton
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-dusaspun.html": "Harga Pipa Beton Dusaspun",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-arthamas.html": "Harga Pipa Beton Arthamas",
+  "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-anicon.html": "Harga Pipa Beton Anicon",
     "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-scg.html": "Harga Pipa Beton SCG",
   "https://www.betonjayareadymix.com/2022/02/harga-pipa-beton-precast.html": "Harga Pipa Beton Precast"
 };
