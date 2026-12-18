@@ -615,6 +615,7 @@ const urlMappingBoxCulvertFromMoneyMasterToChild = {
   "https://www.betonjayareadymix.com/2021/04/box-culvert-depok.html": "Box Culvert Depok",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-tangerang.html": "Box Culvert Tangerang",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-bekasi.html": "Box Culvert Bekasi",
+  "https://www.betonjayareadymix.com/2021/04/box-culvert-karawang.html":  "Box Culvert Karawang",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-bandung.html": "Box Culvert Bandung",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-majalengka.html": "Box Culvert Majalengka",
   "https://www.betonjayareadymix.com/2021/04/box-culvert-jogja.html": "Box Culvert Jogja",
